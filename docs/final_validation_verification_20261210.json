@@ -1,0 +1,956 @@
+{
+  "generated_at_utc": "2026-12-10T23:17:23.790436+00:00",
+  "status": "verified_with_environment_limitations",
+  "old_test_files_unchanged": {
+    "tests\\conftest.py": true,
+    "tests\\test_app.py": true,
+    "tests\\test_compliance.py": true,
+    "tests\\test_cpu_runtime.py": true,
+    "tests\\test_cpu_threads_benchmark.py": true,
+    "tests\\test_deferred_render.py": true,
+    "tests\\test_detector.py": true,
+    "tests\\test_experimental_results.py": true,
+    "tests\\test_final_ui.py": true,
+    "tests\\test_home_modes.py": true,
+    "tests\\test_model_modes.py": true,
+    "tests\\test_realtime_ui.py": true,
+    "tests\\test_rendering_cache.py": true,
+    "tests\\test_reporting.py": true,
+    "tests\\test_tracking.py": true,
+    "tests\\test_tracking_recovery.py": true,
+    "tests\\test_ui_v2.py": true,
+    "tests\\test_ui_v3.py": true,
+    "tests\\test_video_diagnostic.py": true,
+    "tests\\test_video_processor.py": true,
+    "tests\\test_video_timing.py": true,
+    "tests\\test_webcam.py": true,
+    "tests\\test_webcam_lifecycle.py": true,
+    "tests\\test_webcam_realtime.py": true
+  },
+  "all_five_weights_unchanged": {
+    "models\\best_v1.pt": true,
+    "models\\best_v2.pt": true,
+    "models\\best_v3.pt": true,
+    "models\\best.pt": true,
+    "models\\backups\\best-before-final-import.pt": true
+  },
+  "changed_initial_python_files": [
+    "src\\compliance.py",
+    "src\\tracking.py",
+    "src\\ui\\media.py",
+    "src\\ui\\pages.py",
+    "src\\video_processor.py",
+    "src\\webcam.py"
+  ],
+  "current_application_and_tests_sha256": {
+    "app.py": "45679281e134f4a18761abe4ed1f83d1c1dd4d6e3f34b3b076e66bec904a58fc",
+    "src/__init__.py": "31dc502f0345930000a3bee233e830f9f42f4e8d4c2e47a469ac5cbb85a3fc64",
+    "src/compliance.py": "37db75984a37e5524d5d3aecf320147fe4cd9752964adf498ae46e02599003a7",
+    "src/detector.py": "8862968ade48152fbad6d4741b8cb6e3e6a5275ad900206ed6a89ffb94882565",
+    "src/i18n.py": "93e6ed7f974f8ac3a20c2083a3ad7e4042d7a1fdbd45cb95f2985aad43db8521",
+    "src/model_performance.py": "76944681e3a9a968c7ae977210bae4ccb319f6099db30231f707aee1d7b6fe08",
+    "src/model_registry.py": "d89b50c4758c635e9233d3d72d793d6cc5cc9dfa0d6a13a232271974111101a4",
+    "src/pipeline.py": "b5fea9fb1ad8111a3403b7b23a4bba7ff2f9473e814debbbe5443415cea2f4b9",
+    "src/reporting.py": "4978143ebbebe3c7061200feef00a847a54d5e817b266f691f8f64a583c66dcb",
+    "src/schemas.py": "40b48a12c0eed4af4cc7cfbc5a91cf531767c12a680322f5624f04ded5c2bea4",
+    "src/tracking.py": "470c84ce24942e9c9e4084b1d8915d21c859b1ac1a114d35666d0c8ac4951c94",
+    "src/ui/__init__.py": "7478f5a3d9ea6fd19ad5d1e236028680456ab969a7a190cb8731adc974ce3680",
+    "src/ui/components.py": "2903464a983f563c560cf3a16610f8579957cfb19947effc567f3cfbbe450641",
+    "src/ui/design.py": "aacdc9a4e0fedadc614b18eaa979a6c4927ec5897732691d46eb2361d9bc0458",
+    "src/ui/education.py": "8ef257c8360c8dc2aad6b4b891534cd20ffac66ceb6dd7248c8a52257edd9c07",
+    "src/ui/home.py": "f82bbb996c486633d0d509b4be3b8abad8d87c18aa347e0efb83ae49d086ecc8",
+    "src/ui/live_state.py": "425851c72f6636f94a90d34913d434c506c41994c665a9d58050128e27790b15",
+    "src/ui/media.py": "05f7c0508207aeacb90636d126c97bac9c0e7936d4d3a6258b6f54891652715d",
+    "src/ui/native.py": "53bd981a3170f73400d5e475f7dbdaf01d202e1869e572aecf091860aa27e1e8",
+    "src/ui/pages.py": "91c9220bac661cc59dcfc8394a4557855d9e381fa8f55bea04b96580f14eb2ea",
+    "src/ui/state.py": "1b9cf96a9808de3b97bc2e9391275458befc76726f54eade18dbe1aed0ce1122",
+    "src/ui/stream_metrics.py": "64d7caa5a20057d21bfeba4021c4c0891eb568f9b7620c9f359820f1056a0ee8",
+    "src/ui/temporal.py": "c4ca3962e5189fe156135b022c3b3a6e192342d6a29df67b78852cf2d3b8d9f5",
+    "src/ui/workspace.py": "a1fceea2584ad69c1fbbad7d5c7da4d54c3d9707f814b546d0811050e80c98ed",
+    "src/utils.py": "0b8167979f327f673bea9456a17dda87806998db8f7d1c6a210613bca1414f4b",
+    "src/video_processor.py": "c3d37e3bdb6ea01e0de94e206308de25f0aaa5a4463ac80e1d7bc19479a9c7e5",
+    "src/visualization.py": "71b184e1a633c66c31edca0bcf22fed21ddbd64f340f86cd62acc696cbec6a84",
+    "src/webcam.py": "f79fd929ddb109317e59cec32231f85cd867b7c131ab64092d6d399de9d1f9b9",
+    "tests/conftest.py": "6ea72cbd8961fbdd7f0aad8f9a30854e266323913f6ae17f4e4f85b1437b94e6",
+    "tests/test_app.py": "ba8ba3cadea77225c23e4d26df974683b7eb3b239fa3e800d6e0388ff4cd037c",
+    "tests/test_association_quality.py": "62f30a65e65e56fdbb601852c03283c885beaadd4d4c7ef06b7a9666fda2a3de",
+    "tests/test_compliance.py": "774b58fbe35c8936458bd498e009ffb990b4c7eb0efe87a2d3addd5d1c188034",
+    "tests/test_cpu_runtime.py": "ab0ff9827c1e557e947bc7e570410a40ff7b8912bc4dbea85b5be74b52a618c3",
+    "tests/test_cpu_threads_benchmark.py": "4fe79da04839897e7e782d96d6f51e7d20a0825b74f7371c1eccfc19c5b3a4df",
+    "tests/test_deferred_render.py": "ff8a1506b833502014fad52af05105157cffa225cde4c18866b2b1a4c597e0f2",
+    "tests/test_detector.py": "74cc57c14e62b857919fda944e54d3dbec016281fda2f666ed318520f39b8bc5",
+    "tests/test_experimental_results.py": "17f47cc97c16dbe47285c4cd52291762b46074667a541975e14a94d4e064ba6c",
+    "tests/test_final_ui.py": "bd89e31d786a1c87817d0524128fd52269797e12457a96e5618be19c722e9aef",
+    "tests/test_home_modes.py": "370d8c6af90acdebb32b802ea4eafd258b66867fc3fdccc101a4c18bf67c6810",
+    "tests/test_live_freshness.py": "39ba89bcc89394cfaca94eeee5ae56bd004bb3051e0cec49d5c7992bdee98571",
+    "tests/test_live_snapshot_consistency.py": "86eaa0f2b012b3c8004dc765e05ebaf3a97771781fa6cc67cd590e1f1c5b397b",
+    "tests/test_model_modes.py": "4ed249ac62929030330530118c05a1a03b810faece6d222b87ec9dc8e20edb57",
+    "tests/test_realtime_ui.py": "0495dc708f508ac558325201a45e50260292a517af76399f03ab795f2faf3197",
+    "tests/test_rendering_cache.py": "bc1d43b530f5267b8840e1b3126e0522d5b018872d6655abd64c6d7562b78791",
+    "tests/test_reporting.py": "84ece90c1d9d82d5a265fbd5263a530d630f86144b2795a00610d3ec6896c81b",
+    "tests/test_resource_sampling.py": "b6666a48b942ed0e5c8ff340b455a2b198811865c1112273619481eda73d403e",
+    "tests/test_temporal_evidence.py": "599c8b465d4a14686c962e22aa45d449d1ae44e8f16ff7e4da748b4934dc586b",
+    "tests/test_tracking.py": "37edeaac136509b16f7ead840f4e51520905adada4efccdd8bea06a441ea3c40",
+    "tests/test_tracking_adaptive_resolution.py": "711640441ccb3d95168378ddc6b575fce29883ce1ab400cc16b03490b36dd42e",
+    "tests/test_tracking_recovery.py": "1c17cc6106c4c9345db54b2c2a9b23ce604167f5a8383cafdda39153b1b6ed95",
+    "tests/test_ui_v2.py": "b990f85ec6b8019a571ecd84c91e5e98bb4285937fb94677ede66d13d3582d5e",
+    "tests/test_ui_v3.py": "d8c3a3c0ffa367a7b6a6d4720f9e54b3991f05a8f303b82254f88d7e3c2604d6",
+    "tests/test_video_diagnostic.py": "9f0717d2f86510ad7b4905d0a3e60bd6280c210c9aea20cb5450a5079d07d926",
+    "tests/test_video_processor.py": "ee6a16186629a9505c6ff541afe8f46fcc99bb5e21f43010e88c99fbffcab6f7",
+    "tests/test_video_timing.py": "d07a8e610cd12cc71ed46bfcf0746369dc1cb6d10681e3f09e7deb4c367e518b",
+    "tests/test_webcam.py": "f272cae1358a3890f40d8814f73c84b26d7729238820dbac40593effd4154413",
+    "tests/test_webcam_lifecycle.py": "694f9684b270f332b81984d85f8aadcf43ccba92aa1b0b866057668e506d03c9",
+    "tests/test_webcam_realtime.py": "2ba28c884dcdd1e2892f52b79d3cdffe99d376fa586f15cf9e50117c8912fed9",
+    "run.ps1": "80e86f2379f982b8e895f0270d0ee2d017f424f368248e368cf05eae323aea39",
+    "src/locales/en.json": "d8006a00d7d8a40d6e7ff39d1df6ea8a7faa3eea34206ad4117101de84d6c993",
+    "src/locales/fr.json": "4649e5854f1d95f1d0c23d504601c631a6592954bf0ddd8fe9dddebda2ecee08"
+  },
+  "pytest": {
+    "total": 263,
+    "passed": 263,
+    "failed": 0,
+    "skipped": 0,
+    "junit_sha256": "5ee0650707e37ff283dd4ca5cbba29212804ecf55153f659206154ca4c1a4b6e"
+  },
+  "javascript": {
+    "node": "v26.14.0",
+    "checks_passed": [
+      "retired_backend_session_rejected",
+      "new_browser_uuid",
+      "current_backend_linked",
+      "stats_failure_invalidates_both_rates",
+      "stats_recovery",
+      "new_peer_survives_old_async_reply",
+      "old_video_callback_ignored",
+      "closed_peer_clears_rates",
+      "listeners_and_proxy_released"
+    ]
+  },
+  "pip_check": "passed",
+  "video_phases": {
+    "baseline": {
+      "status": "completed",
+      "jobs": [
+        {
+          "job_id": "01-df2f645caad8",
+          "frames": 577,
+          "session_id": "c4076304-1715-4625-9258-8663bbc4125e",
+          "artifact_hashes_valid": true,
+          "duration_error_seconds": 2.4065732397104966e-05,
+          "audio_streams": 1
+        },
+        {
+          "job_id": "02-2e633994b2a2",
+          "frames": 206,
+          "session_id": "0e842362-743a-4a78-9751-5bbd9e31709a",
+          "artifact_hashes_valid": true,
+          "duration_error_seconds": 0.0,
+          "audio_streams": 0
+        },
+        {
+          "job_id": "03-e51c9e7e95be",
+          "frames": 292,
+          "session_id": "3df4284f-bfec-4512-936c-e5946804f3bc",
+          "artifact_hashes_valid": true,
+          "duration_error_seconds": 0.0,
+          "audio_streams": 0
+        }
+      ]
+    },
+    "after": {
+      "status": "completed",
+      "jobs": [
+        {
+          "job_id": "01-df2f645caad8",
+          "frames": 577,
+          "session_id": "6fef8139-daaf-4ae5-83e6-5f369e471e1f",
+          "artifact_hashes_valid": true,
+          "duration_error_seconds": 2.4065732397104966e-05,
+          "audio_streams": 1
+        },
+        {
+          "job_id": "02-2e633994b2a2",
+          "frames": 206,
+          "session_id": "13b3577f-cd03-48ad-a0bc-9f0441557e58",
+          "artifact_hashes_valid": true,
+          "duration_error_seconds": 0.0,
+          "audio_streams": 0
+        },
+        {
+          "job_id": "03-e51c9e7e95be",
+          "frames": 292,
+          "session_id": "6e372fbb-7c4f-4ec0-8faf-b90c9954e374",
+          "artifact_hashes_valid": true,
+          "duration_error_seconds": 0.0,
+          "audio_streams": 0
+        }
+      ]
+    }
+  },
+  "all_six_tracking_sessions_distinct": true,
+  "images": {
+    "completed": 60,
+    "export_checks": [
+      {
+        "case": "video3-000000",
+        "mode": "balanced",
+        "checks": {
+          "fr": {
+            "nonempty": true,
+            "png_magic": true,
+            "pdf_header_and_eof": true,
+            "csv_headers": [
+              "Identifiant",
+              "Confiance personne",
+              "Casque",
+              "Gilet",
+              "Statut",
+              "Confiance casque",
+              "Confiance gilet",
+              "Association ambiguë",
+              "Visibilité partielle",
+              "Petite détection"
+            ],
+            "json_model_and_parameters": true
+          },
+          "en": {
+            "nonempty": true,
+            "png_magic": true,
+            "pdf_header_and_eof": true,
+            "csv_headers": [
+              "Person ID",
+              "Person confidence",
+              "Hardhat",
+              "Safety vest",
+              "Status",
+              "Hardhat confidence",
+              "Vest confidence",
+              "Ambiguous association",
+              "Partial visibility",
+              "Small detection"
+            ],
+            "json_model_and_parameters": true
+          }
+        }
+      },
+      {
+        "case": "video3-000000",
+        "mode": "detailed",
+        "checks": {
+          "fr": {
+            "nonempty": true,
+            "png_magic": true,
+            "pdf_header_and_eof": true,
+            "csv_headers": [
+              "Identifiant",
+              "Confiance personne",
+              "Casque",
+              "Gilet",
+              "Statut",
+              "Confiance casque",
+              "Confiance gilet",
+              "Association ambiguë",
+              "Visibilité partielle",
+              "Petite détection"
+            ],
+            "json_model_and_parameters": true
+          },
+          "en": {
+            "nonempty": true,
+            "png_magic": true,
+            "pdf_header_and_eof": true,
+            "csv_headers": [
+              "Person ID",
+              "Person confidence",
+              "Hardhat",
+              "Safety vest",
+              "Status",
+              "Hardhat confidence",
+              "Vest confidence",
+              "Ambiguous association",
+              "Partial visibility",
+              "Small detection"
+            ],
+            "json_model_and_parameters": true
+          }
+        }
+      },
+      {
+        "case": "video3-000000",
+        "mode": "fast",
+        "checks": {
+          "fr": {
+            "nonempty": true,
+            "png_magic": true,
+            "pdf_header_and_eof": true,
+            "csv_headers": [
+              "Identifiant",
+              "Confiance personne",
+              "Casque",
+              "Gilet",
+              "Statut",
+              "Confiance casque",
+              "Confiance gilet",
+              "Association ambiguë",
+              "Visibilité partielle",
+              "Petite détection"
+            ],
+            "json_model_and_parameters": true
+          },
+          "en": {
+            "nonempty": true,
+            "png_magic": true,
+            "pdf_header_and_eof": true,
+            "csv_headers": [
+              "Person ID",
+              "Person confidence",
+              "Hardhat",
+              "Safety vest",
+              "Status",
+              "Hardhat confidence",
+              "Vest confidence",
+              "Ambiguous association",
+              "Partial visibility",
+              "Small detection"
+            ],
+            "json_model_and_parameters": true
+          }
+        }
+      }
+    ],
+    "all_artifact_hashes_valid": true
+  },
+  "post_benchmark_webcam_only_changes": {
+    "files": [
+      "src/tracking.py",
+      "src/webcam.py"
+    ],
+    "current_backend_sha256": {
+      "src/detector.py": "8862968ade48152fbad6d4741b8cb6e3e6a5275ad900206ed6a89ffb94882565",
+      "src/model_registry.py": "d89b50c4758c635e9233d3d72d793d6cc5cc9dfa0d6a13a232271974111101a4",
+      "src/pipeline.py": "b5fea9fb1ad8111a3403b7b23a4bba7ff2f9473e814debbbe5443415cea2f4b9",
+      "src/schemas.py": "40b48a12c0eed4af4cc7cfbc5a91cf531767c12a680322f5624f04ded5c2bea4",
+      "src/compliance.py": "37db75984a37e5524d5d3aecf320147fe4cd9752964adf498ae46e02599003a7",
+      "src/visualization.py": "71b184e1a633c66c31edca0bcf22fed21ddbd64f340f86cd62acc696cbec6a84",
+      "src/video_processor.py": "c3d37e3bdb6ea01e0de94e206308de25f0aaa5a4463ac80e1d7bc19479a9c7e5",
+      "src/reporting.py": "4978143ebbebe3c7061200feef00a847a54d5e817b266f691f8f64a583c66dcb",
+      "src/utils.py": "0b8167979f327f673bea9456a17dda87806998db8f7d1c6a210613bca1414f4b",
+      "src/tracking.py": "470c84ce24942e9c9e4084b1d8915d21c859b1ac1a114d35666d0c8ac4951c94",
+      "src/webcam.py": "f79fd929ddb109317e59cec32231f85cd867b7c131ab64092d6d399de9d1f9b9"
+    },
+    "video_fixed_resolution_replay": "tracking-default-replay/proof.json",
+    "unchanged_frame_results": 1075,
+    "neural_forwards_during_replay": 0,
+    "not_a_new_performance_measurement": true
+  },
+  "browser": {
+    "accepted_report": "outputs/final-validation-20261210/browser-run-r10/acceptance.json",
+    "report_status": "passed_remaining_components_qualified_exports",
+    "full_acceptance_passed": false,
+    "prior_image_validation": {
+      "report": "outputs\\final-validation-20261210\\browser-run-r5\\acceptance.json",
+      "report_sha256": "e45c3197cfa1fc2766862edabf7ec70c1b78708b072e944294a90fd3d8c1efda",
+      "completed_primary_cases": 6,
+      "completed_primary_exports": 24,
+      "prior_report_status": "failed",
+      "prior_unresolved_error": {
+        "type": "AssertionError",
+        "message": "Missing downloads in D:\\SafeVision-AI\\outputs\\final-validation-20261210\\browser-run-r5\\downloads\\image-retained-fr: ['safevision-analysis.png']; recent events: [{'method': 'Browser.downloadProgress', 'params': {'guid': '9e69698e-4e39-4f1a-8b49-384702f3300c', 'totalBytes': 0, 'receivedBytes': 14871413, 'state': 'inProgress'}}, {'method': 'Browser.downloadProgress', 'params': {'guid': '9e69698e-4e39-4f1a-8b49-384702f3300c', 'totalBytes': 14871413, 'receivedBytes': 14871413, 'state': 'inProgress'}}, {'method': 'Browser.downloadProgress', 'params': {'guid': '9e69698e-4e39-4f1a-8b49-384702f3300c', 'totalBytes': 14871413, 'receivedBytes': 14871413, 'state': 'completed', 'filePath': 'D:\\\\SafeVision-AI\\\\outputs\\\\final-validation-20261210\\\\browser-run-r5\\\\downloads\\\\image-retained-en\\\\safevision-analysis.pdf'}}, {'method': 'Browser.downloadWillBegin', 'params': {'frameId': 'B1EC884B15517EE5BFA172CD8C0DF7BE', 'guid': 'fc69c585-ff66-4207-bf64-040be5e00e5a', 'url': 'http://127.0.0.1:8501/media/c1b148e4820c9a50564ff35dfbbf3242.png', 'suggestedFilename': 'safevision-analysis.png'}}, {'method': 'Browser.downloadProgress', 'params': {'guid': 'fc69c585-ff66-4207-bf64-040be5e00e5a', 'totalBytes': 3458783, 'receivedBytes': 0, 'state': 'inProgress'}}, {'method': 'Browser.downloadProgress', 'params': {'guid': 'fc69c585-ff66-4207-bf64-040be5e00e5a', 'totalBytes': 3458783, 'receivedBytes': 0, 'state': 'inProgress'}}, {'method': 'Browser.downloadProgress', 'params': {'guid': 'fc69c585-ff66-4207-bf64-040be5e00e5a', 'totalBytes': 3458783, 'receivedBytes': 0, 'state': 'inProgress'}}, {'method': 'Browser.downloadProgress', 'params': {'guid': 'fc69c585-ff66-4207-bf64-040be5e00e5a', 'totalBytes': 3458783, 'receivedBytes': 0, 'state': 'canceled'}}]",
+        "traceback": "Traceback (most recent call last):\n  File \"D:\\SafeVision-AI\\outputs\\final-validation-20261210\\browser_acceptance.py\", line 586, in run\n    self.images()\n  File \"D:\\SafeVision-AI\\outputs\\final-validation-20261210\\browser_acceptance.py\", line 299, in images\n    _, preserved = self.download_image(\"image-retained-\" + language)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\SafeVision-AI\\outputs\\final-validation-20261210\\browser_acceptance.py\", line 237, in download_image\n    self.downloaded(folder, [\"safevision-analysis.\" + (\"png\", \"csv\", \"json\", \"pdf\")[index]])\n  File \"D:\\SafeVision-AI\\outputs\\final-validation-20261210\\browser_acceptance.py\", line 256, in downloaded\n    raise AssertionError(f\"Missing downloads in {folder}: {names}; recent events: {self.b['qa_download_events'][-8:]}\")\nAssertionError: Missing downloads in D:\\SafeVision-AI\\outputs\\final-validation-20261210\\browser-run-r5\\downloads\\image-retained-fr: ['safevision-analysis.png']; recent events: [{'method': 'Browser.downloadProgress', 'params': {'guid': '9e69698e-4e39-4f1a-8b49-384702f3300c', 'totalBytes': 0, 'receivedBytes': 14871413, 'state': 'inProgress'}}, {'method': 'Browser.downloadProgress', 'params': {'guid': '9e69698e-4e39-4f1a-8b49-384702f3300c', 'totalBytes': 14871413, 'receivedBytes': 14871413, 'state': 'inProgress'}}, {'method': 'Browser.downloadProgress', 'params': {'guid': '9e69698e-4e39-4f1a-8b49-384702f3300c', 'totalBytes': 14871413, 'receivedBytes': 14871413, 'state': 'completed', 'filePath': 'D:\\\\SafeVision-AI\\\\outputs\\\\final-validation-20261210\\\\browser-run-r5\\\\downloads\\\\image-retained-en\\\\safevision-analysis.pdf'}}, {'method': 'Browser.downloadWillBegin', 'params': {'frameId': 'B1EC884B15517EE5BFA172CD8C0DF7BE', 'guid': 'fc69c585-ff66-4207-bf64-040be5e00e5a', 'url': 'http://127.0.0.1:8501/media/c1b148e4820c9a50564ff35dfbbf3242.png', 'suggestedFilename': 'safevision-analysis.png'}}, {'method': 'Browser.downloadProgress', 'params': {'guid': 'fc69c585-ff66-4207-bf64-040be5e00e5a', 'totalBytes': 3458783, 'receivedBytes': 0, 'state': 'inProgress'}}, {'method': 'Browser.downloadProgress', 'params': {'guid': 'fc69c585-ff66-4207-bf64-040be5e00e5a', 'totalBytes': 3458783, 'receivedBytes': 0, 'state': 'inProgress'}}, {'method': 'Browser.downloadProgress', 'params': {'guid': 'fc69c585-ff66-4207-bf64-040be5e00e5a', 'totalBytes': 3458783, 'receivedBytes': 0, 'state': 'inProgress'}}, {'method': 'Browser.downloadProgress', 'params': {'guid': 'fc69c585-ff66-4207-bf64-040be5e00e5a', 'totalBytes': 3458783, 'receivedBytes': 0, 'state': 'canceled'}}]\n"
+      },
+      "additional_retained_fr_png_download": "unresolved_previous_environment_failure",
+      "scope": "Existing primary cases validated in the referenced run; no new image inference in this continuation."
+    },
+    "prior_runtime_validation": {
+      "report": "outputs\\final-validation-20261210\\browser-run-r7\\acceptance.json",
+      "report_sha256": "6c308e78b4f9bf39932735fdaef45e05f069705463a6f9648ac7c97598c0e2fa",
+      "prior_report_status": "failed",
+      "prior_error": {
+        "type": "RuntimeError",
+        "message": "{'exceptionId': 1, 'text': 'Uncaught', 'lineNumber': 0, 'columnNumber': 138, 'scriptId': '1473', 'stackTrace': {'callFrames': [{'functionName': '', 'scriptId': '1473', 'url': '', 'lineNumber': 0, 'columnNumber': 144}, {'functionName': '', 'scriptId': '1473', 'url': '', 'lineNumber': 0, 'columnNumber': 214}]}, 'exception': {'type': 'object', 'subtype': 'error', 'className': 'Error', 'description': 'Error: No per-frame statistics\\n    at <anonymous>:1:145\\n    at <anonymous>:1:215', 'objectId': '-8938716060589369708.6.2'}}",
+        "traceback": "Traceback (most recent call last):\n  File \"D:\\SafeVision-AI\\outputs\\final-validation-20261210\\browser_acceptance.py\", line 688, in run\n    self.video()\n  File \"D:\\SafeVision-AI\\outputs\\final-validation-20261210\\browser_acceptance.py\", line 592, in video\n    self.inspect_video_temporal(payload)\n  File \"D:\\SafeVision-AI\\outputs\\final-validation-20261210\\browser_acceptance.py\", line 601, in inspect_video_temporal\n    self.js(\"(()=>{const s=[...document.querySelectorAll('summary')].find(n=>n.innerText.trim()===\" +\n  File \"D:\\SafeVision-AI\\outputs\\confidence-20261210\\browser_acceptance.py\", line 131, in js\n    return self.b[\"js\"](expression)\n           ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\SafeVision-AI\\outputs\\browser_validate.py\", line 35, in js\nRuntimeError: {'exceptionId': 1, 'text': 'Uncaught', 'lineNumber': 0, 'columnNumber': 138, 'scriptId': '1473', 'stackTrace': {'callFrames': [{'functionName': '', 'scriptId': '1473', 'url': '', 'lineNumber': 0, 'columnNumber': 144}, {'functionName': '', 'scriptId': '1473', 'url': '', 'lineNumber': 0, 'columnNumber': 214}]}, 'exception': {'type': 'object', 'subtype': 'error', 'className': 'Error', 'description': 'Error: No per-frame statistics\\n    at <anonymous>:1:145\\n    at <anonymous>:1:215', 'objectId': '-8938716060589369708.6.2'}}\n"
+      },
+      "components_inherited": [
+        "webcam",
+        "video",
+        "restart",
+        "freshness_pause",
+        "controlled_encoder_resize",
+        "resources",
+        "timeline"
+      ],
+      "claim_limit": "R7 remains failed on an expander-title harness selector; completed runtime/video checks are inherited exactly, never rerun or relabeled as a successful R7."
+    },
+    "prior_ui_validation": {
+      "report": "outputs\\final-validation-20261210\\browser-run-r9\\acceptance.json",
+      "report_sha256": "6c23dac4b447218df87424fe1a7ca68b7caccecfa0cb6fdfc5c7fed661316e8d",
+      "prior_report_status": "failed",
+      "prior_error": {
+        "type": "RuntimeError",
+        "message": "Timed out: document.body.innerText.includes(\"Image invalide. Choisissez un JPEG ou PNG de moins de 20 Mo. \")\nSkip to main content\nSafeVision AI\nESPACE D’INSPECTION\n\nAccueil\n\nAnalyse d’image\n\nAnalyse vidéo\n\nSurveillance en direct\n\nPerformances du modèle\n\nÀ propos du projet\n\nPRÉFÉRENCES\n\nFR / EN\n\nApparence\n\nMode de détection\n\nRéglages d’inspection\n\nexpand_more\n\nEffacer les inspections\n\nModèle chargé\nYOLOv8n\nMoteur CPU\n640 × 640\nbest_v2.pt\nSafeVision AI\n/\nESPACE D’INSPECTION\nAnalyse d’image\n\nJPEG ou PNG · 20 Mo maximum · traitement local\n\nBalanced · V2 · YOLOv8n · 640 × 640\ncontrol...nvalid.png\n32.0B\nadd icon\nadd\n\nSeuil de confiance 0,25 · IoU 0,45\n\nImage invalide. Choisissez un JPEG ou PNG de moins de 20 Mo.\n\nkeyboard_arrow_right\n\nDétails techniques\n\nSafeVision AI · La vision au service de la sécurité\nInférence locale · Vérification humaine",
+        "traceback": "Traceback (most recent call last):\n  File \"D:\\SafeVision-AI\\outputs\\final-validation-20261210\\browser_continue_ui.py\", line 71, in <module>\n    qa.invalid_uploads()\n  File \"D:\\SafeVision-AI\\outputs\\final-validation-20261210\\browser_acceptance.py\", line 647, in invalid_uploads\n    self.wait(\"document.body.innerText.includes(\" + json.dumps(CATALOGUES[language][\"invalid_image\"]) + \")\")\n  File \"D:\\SafeVision-AI\\outputs\\confidence-20261210\\browser_acceptance.py\", line 134, in wait\n    return self.b[\"wait_for\"](expression, timeout=timeout)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\SafeVision-AI\\outputs\\browser_validate.py\", line 45, in wait_for\n    def contains(text):\n        ^^^^^^^^^^^^^^^^\nRuntimeError: Timed out: document.body.innerText.includes(\"Image invalide. Choisissez un JPEG ou PNG de moins de 20 Mo. \")\nSkip to main content\nSafeVision AI\nESPACE D’INSPECTION\n\nAccueil\n\nAnalyse d’image\n\nAnalyse vidéo\n\nSurveillance en direct\n\nPerformances du modèle\n\nÀ propos du projet\n\nPRÉFÉRENCES\n\nFR / EN\n\nApparence\n\nMode de détection\n\nRéglages d’inspection\n\nexpand_more\n\nEffacer les inspections\n\nModèle chargé\nYOLOv8n\nMoteur CPU\n640 × 640\nbest_v2.pt\nSafeVision AI\n/\nESPACE D’INSPECTION\nAnalyse d’image\n\nJPEG ou PNG · 20 Mo maximum · traitement local\n\nBalanced · V2 · YOLOv8n · 640 × 640\ncontrol...nvalid.png\n32.0B\nadd icon\nadd\n\nSeuil de confiance 0,25 · IoU 0,45\n\nImage invalide. Choisissez un JPEG ou PNG de moins de 20 Mo.\n\nkeyboard_arrow_right\n\nDétails techniques\n\nSafeVision AI · La vision au service de la sécurité\nInférence locale · Vérification humaine\n"
+      },
+      "components_inherited": [
+        "matrix",
+        "video_temporal_ui_inspections",
+        "cached_video_UI_binding"
+      ],
+      "claim_limit": "The original report remains failed only on trailing catalogue whitespace in an expected error; its completed 48 matrix cases and six temporal UI bindings are inherited exactly."
+    },
+    "reported_limitations": [
+      "Image/video acceptance has no exhaustive human annotations and does not measure precision/recall or verified unique workers.",
+      "Controlled NotAllowedError checks UI recovery, not a real OS camera permission or physical sensor.",
+      "CPU/RAM traces are descriptive process-tree samples; RSS sums include shared pages."
+    ],
+    "known_export_limitation": {
+      "native_browser_downloads_verified_this_run": false,
+      "native_browser_filesystem_attempted_this_run": false,
+      "observed_prior_error": "Chrome FILE_NO_SPACE interruption code 3 despite D target/TEMP/TMP; C system volume full",
+      "capture_policy": "Actual UI-generated download links are intercepted; HTTP media responses or exact generated Blobs are saved on D and hashed.",
+      "claim_limit": "Qualified export payload/content validation only; native Chrome download completion remains unverified in this continuation."
+    },
+    "qualified_export_captures": [
+      {
+        "path": "outputs\\final-validation-20261210\\browser-run-r7\\downloads\\balanced-active\\safevision-webcam-session.json",
+        "source_url": "http://127.0.0.1:8501/media/7cf61c1c1b3882ec87778e78c3653d02.json",
+        "transport": "http_ui_generated_media_link",
+        "http_status": 200,
+        "bytes": 3232,
+        "sha256": "797756e278fb0a6ddb4a1bf3519bb9e2e4c8c619f9b72a3693df00a4998cd5e9",
+        "browser_download_verified": false,
+        "native_browser_filesystem_attempted": false,
+        "ui_generated_link_observed": true
+      },
+      {
+        "path": "outputs\\final-validation-20261210\\browser-run-r7\\downloads\\balanced-active\\safevision-browser-fps.json",
+        "source_url": "blob:http://127.0.0.1:8501/737ae64b-6663-4a2f-a532-20ec8f6dc8f6",
+        "transport": "cdp_generated_blob",
+        "http_status": null,
+        "bytes": 1656,
+        "sha256": "463b55c1fef606128f611e8c47486842fcc30e599f129b1ffa19943cc8ccd01d",
+        "browser_download_verified": false,
+        "native_browser_filesystem_attempted": false,
+        "ui_generated_link_observed": true
+      },
+      {
+        "path": "outputs\\final-validation-20261210\\browser-run-r7\\downloads\\balanced-stale-paused-sender\\safevision-webcam-session.json",
+        "source_url": "http://127.0.0.1:8501/media/68bfa09a1fcc3cf9a9f0e5917eb09da5.json",
+        "transport": "http_ui_generated_media_link",
+        "http_status": 200,
+        "bytes": 3225,
+        "sha256": "40bc25a2c9bf3bf88b560335986150a169509493220af7eea75237a26b29187f",
+        "browser_download_verified": false,
+        "native_browser_filesystem_attempted": false,
+        "ui_generated_link_observed": true
+      },
+      {
+        "path": "outputs\\final-validation-20261210\\browser-run-r7\\downloads\\balanced-stale-paused-sender\\safevision-browser-fps.json",
+        "source_url": "blob:http://127.0.0.1:8501/8b0c7c2e-eaf2-4cab-9551-9a65c564754d",
+        "transport": "cdp_generated_blob",
+        "http_status": null,
+        "bytes": 1645,
+        "sha256": "b0d32febd323fed6d0a33d9ceafb0fad45d79e5daf6f1b6be8bdb27193565699",
+        "browser_download_verified": false,
+        "native_browser_filesystem_attempted": false,
+        "ui_generated_link_observed": true
+      },
+      {
+        "path": "outputs\\final-validation-20261210\\browser-run-r7\\downloads\\balanced-controlled-encoder-resize\\safevision-webcam-session.json",
+        "source_url": "http://127.0.0.1:8501/media/89e83b8ccbdb3bb6afe826b71e023458.json",
+        "transport": "http_ui_generated_media_link",
+        "http_status": 200,
+        "bytes": 3225,
+        "sha256": "a663519b79a76142ea2b17f96f06057931c4fcd8a7e8094d0404edf13933fd33",
+        "browser_download_verified": false,
+        "native_browser_filesystem_attempted": false,
+        "ui_generated_link_observed": true
+      },
+      {
+        "path": "outputs\\final-validation-20261210\\browser-run-r7\\downloads\\balanced-controlled-encoder-resize\\safevision-browser-fps.json",
+        "source_url": "blob:http://127.0.0.1:8501/73d142a1-3b63-4d8e-9d95-5f1f938c9f52",
+        "transport": "cdp_generated_blob",
+        "http_status": null,
+        "bytes": 1657,
+        "sha256": "5c5bc4de8b10ad05aec314edc7619eb9ce703052e0c51a0187eba55697ce4d15",
+        "browser_download_verified": false,
+        "native_browser_filesystem_attempted": false,
+        "ui_generated_link_observed": true
+      },
+      {
+        "path": "outputs\\final-validation-20261210\\browser-run-r7\\downloads\\fast-active\\safevision-webcam-session.json",
+        "source_url": "http://127.0.0.1:8501/media/1fe7833184b1db32fcf48e4a79cf8e91.json",
+        "transport": "http_ui_generated_media_link",
+        "http_status": 200,
+        "bytes": 3224,
+        "sha256": "3014d6a057558868bb7f7c738d81b152079e1abc1df841c9085352d2f68173fe",
+        "browser_download_verified": false,
+        "native_browser_filesystem_attempted": false,
+        "ui_generated_link_observed": true
+      },
+      {
+        "path": "outputs\\final-validation-20261210\\browser-run-r7\\downloads\\fast-active\\safevision-browser-fps.json",
+        "source_url": "blob:http://127.0.0.1:8501/79bd1838-3263-4109-80fd-6f7a1753bc7e",
+        "transport": "cdp_generated_blob",
+        "http_status": null,
+        "bytes": 1652,
+        "sha256": "2e498275c9965bd27c05ada7127e4025ae4d060dde013f60a901b568106af587",
+        "browser_download_verified": false,
+        "native_browser_filesystem_attempted": false,
+        "ui_generated_link_observed": true
+      },
+      {
+        "path": "outputs\\final-validation-20261210\\browser-run-r7\\downloads\\detailed-active\\safevision-webcam-session.json",
+        "source_url": "http://127.0.0.1:8501/media/fb092ec656a1156bf8e4431c5542d042.json",
+        "transport": "http_ui_generated_media_link",
+        "http_status": 200,
+        "bytes": 3226,
+        "sha256": "9148a2b179729ca35258d8c876c72aef0bcc25530d4477f393c6b58e07450a82",
+        "browser_download_verified": false,
+        "native_browser_filesystem_attempted": false,
+        "ui_generated_link_observed": true
+      },
+      {
+        "path": "outputs\\final-validation-20261210\\browser-run-r7\\downloads\\detailed-active\\safevision-browser-fps.json",
+        "source_url": "blob:http://127.0.0.1:8501/a39d49a1-fe39-4b7d-b264-28cbb64c2ead",
+        "transport": "cdp_generated_blob",
+        "http_status": null,
+        "bytes": 1658,
+        "sha256": "188086f7d2626d7c7b2956aa28386542c3c6b4c7bca458bab23639fa8463d2a9",
+        "browser_download_verified": false,
+        "native_browser_filesystem_attempted": false,
+        "ui_generated_link_observed": true
+      },
+      {
+        "path": "outputs\\final-validation-20261210\\browser-run-r7\\downloads\\balanced-restart\\safevision-webcam-session.json",
+        "source_url": "http://127.0.0.1:8501/media/efaca5e94c4332a54dde99d95db1599e.json",
+        "transport": "http_ui_generated_media_link",
+        "http_status": 200,
+        "bytes": 3220,
+        "sha256": "93b4dc2a6c6350b6f75f184bff093b7036e8a1b0095a00800093eb14872608f7",
+        "browser_download_verified": false,
+        "native_browser_filesystem_attempted": false,
+        "ui_generated_link_observed": true
+      },
+      {
+        "path": "outputs\\final-validation-20261210\\browser-run-r7\\downloads\\balanced-restart\\safevision-browser-fps.json",
+        "source_url": "blob:http://127.0.0.1:8501/bbdff83d-d88b-449d-8654-bcf51830d334",
+        "transport": "cdp_generated_blob",
+        "http_status": null,
+        "bytes": 1656,
+        "sha256": "ef7aeb90d5da7ceb048fc060139642c69b50ad208604742fb811cad89723f974",
+        "browser_download_verified": false,
+        "native_browser_filesystem_attempted": false,
+        "ui_generated_link_observed": true
+      },
+      {
+        "path": "outputs\\final-validation-20261210\\browser-run-r7\\downloads\\balanced-video-n1\\safevision-video.mp4",
+        "source_url": "http://127.0.0.1:8501/media/b5cba52566967c39b13385c43ad0f9c5.mp4",
+        "transport": "http_ui_generated_media_link",
+        "http_status": 200,
+        "bytes": 21281447,
+        "sha256": "559b02d4c93d4c5b884858e783479f8e9c73d506a105cd64c0f1ad715a96b4ca",
+        "browser_download_verified": false,
+        "native_browser_filesystem_attempted": false,
+        "ui_generated_link_observed": true
+      },
+      {
+        "path": "outputs\\final-validation-20261210\\browser-run-r7\\downloads\\balanced-video-n1\\safevision-video.csv",
+        "source_url": "http://127.0.0.1:8501/media/4e9d6bdc9cdde0a8bd844af72cd5e46e.csv",
+        "transport": "http_ui_generated_media_link",
+        "http_status": 200,
+        "bytes": 126835,
+        "sha256": "69857d9c3360cfbdd8c1f891d8c57e5558e72e747e675bfb400c72005a34a7a3",
+        "browser_download_verified": false,
+        "native_browser_filesystem_attempted": false,
+        "ui_generated_link_observed": true
+      },
+      {
+        "path": "outputs\\final-validation-20261210\\browser-run-r7\\downloads\\balanced-video-n1\\safevision-video.json",
+        "source_url": "http://127.0.0.1:8501/media/59766e1b0040ccf346b27bb8a7be07ac.json",
+        "transport": "http_ui_generated_media_link",
+        "http_status": 200,
+        "bytes": 2733983,
+        "sha256": "f3c233934dc8c7f718ccf641818c0e4d957149e5ee0ea3feaefda24a5960426a",
+        "browser_download_verified": false,
+        "native_browser_filesystem_attempted": false,
+        "ui_generated_link_observed": true
+      }
+    ],
+    "component_source": {
+      "webcam": "outputs\\final-validation-20261210\\browser-run-r7\\acceptance.json",
+      "video": "outputs\\final-validation-20261210\\browser-run-r7\\acceptance.json",
+      "restart": "outputs\\final-validation-20261210\\browser-run-r7\\acceptance.json",
+      "freshness_pause": "outputs\\final-validation-20261210\\browser-run-r7\\acceptance.json",
+      "controlled_encoder_resize": "outputs\\final-validation-20261210\\browser-run-r7\\acceptance.json",
+      "resources": "outputs\\final-validation-20261210\\browser-run-r7\\acceptance.json",
+      "timeline": "outputs\\final-validation-20261210\\browser-run-r7\\acceptance.json",
+      "prior_runtime_controlled_errors": "outputs\\final-validation-20261210\\browser-run-r7\\acceptance.json",
+      "matrix": "outputs\\final-validation-20261210\\browser-run-r9\\acceptance.json",
+      "video_temporal_ui_inspections": "outputs\\final-validation-20261210\\browser-run-r9\\acceptance.json",
+      "cached_video_UI_binding": "outputs\\final-validation-20261210\\browser-run-r9\\acceptance.json"
+    },
+    "cached_video_UI_binding": {
+      "export_json": "outputs\\final-validation-20261210\\browser-run-r7\\downloads\\balanced-video-n1\\safevision-video.json",
+      "sha256": "f3c233934dc8c7f718ccf641818c0e4d957149e5ee0ea3feaefda24a5960426a",
+      "frames_analyzed": 577,
+      "model_sha256": "a2be9dc1802016ba356589570fac89963a0cec60dcbc003f1160f878b6c540bc",
+      "matching_cached_player_duration": 24.085,
+      "navigation_before_inspection": false,
+      "new_neural_inference": false
+    },
+    "temporal_ui_inspections": [
+      {
+        "language": "fr",
+        "source_frame_index": 0,
+        "displayed_rows": [
+          [
+            "T0001",
+            "Conforme détecté",
+            "Confirmation en attente",
+            "1",
+            "Personne partielle"
+          ],
+          [
+            "T0002",
+            "À vérifier : casque non détecté",
+            "À vérifier · en attente",
+            "1",
+            "Personne partielle"
+          ]
+        ],
+        "observed_phases": [
+          "pending_confirmation",
+          "pending_review"
+        ]
+      },
+      {
+        "language": "fr",
+        "source_frame_index": 1,
+        "displayed_rows": [
+          [
+            "T0001",
+            "Conforme détecté",
+            "Confirmation en attente",
+            "2",
+            "Personne partielle"
+          ]
+        ],
+        "observed_phases": [
+          "pending_confirmation"
+        ]
+      },
+      {
+        "language": "fr",
+        "source_frame_index": 576,
+        "displayed_rows": [
+          [
+            "T0002",
+            "Conforme détecté",
+            "EPI actuels confirmés",
+            "106",
+            "Personne partielle"
+          ],
+          [
+            "T0009",
+            "À vérifier : casque non détecté",
+            "À vérifier · en attente",
+            "1",
+            ""
+          ]
+        ],
+        "observed_phases": [
+          "confirmed_current",
+          "pending_review"
+        ]
+      },
+      {
+        "language": "en",
+        "source_frame_index": 0,
+        "displayed_rows": [
+          [
+            "T0001",
+            "Detected compliant",
+            "Pending confirmation",
+            "1",
+            "Partial person"
+          ],
+          [
+            "T0002",
+            "Review: hardhat not detected",
+            "Pending review",
+            "1",
+            "Partial person"
+          ]
+        ],
+        "observed_phases": [
+          "pending_confirmation",
+          "pending_review"
+        ]
+      },
+      {
+        "language": "en",
+        "source_frame_index": 1,
+        "displayed_rows": [
+          [
+            "T0001",
+            "Detected compliant",
+            "Pending confirmation",
+            "2",
+            "Partial person"
+          ]
+        ],
+        "observed_phases": [
+          "pending_confirmation"
+        ]
+      },
+      {
+        "language": "en",
+        "source_frame_index": 576,
+        "displayed_rows": [
+          [
+            "T0002",
+            "Detected compliant",
+            "Current PPE confirmed",
+            "106",
+            "Partial person"
+          ],
+          [
+            "T0009",
+            "Review: hardhat not detected",
+            "Pending review",
+            "1",
+            ""
+          ]
+        ],
+        "observed_phases": [
+          "confirmed_current",
+          "pending_review"
+        ]
+      }
+    ],
+    "controlled_input_error_cases": [
+      [
+        "corrupt_image",
+        "en"
+      ],
+      [
+        "corrupt_image",
+        "fr"
+      ],
+      [
+        "corrupt_mp4",
+        "en"
+      ],
+      [
+        "corrupt_mp4",
+        "fr"
+      ]
+    ],
+    "camera_permission_denial_controlled_only": true,
+    "accepted_sha256": "d87753ba7242b43188d972a12281a05891ae61192c761466e7847c38702d73a0",
+    "matrix_cases": 48,
+    "image_cases": 6,
+    "image_artifacts": [
+      {
+        "mode": "balanced",
+        "folder": "outputs\\final-validation-20261210\\browser-run-r5\\downloads\\image-0-balanced",
+        "sha256": {
+          "png": "cff569d3dcbd346eba2f8d3d9c18b06e2b5a908e698b5d7c697d7bed8def00dc",
+          "csv": "66e5001a6ab647693afb4706d9800853811248cf160fd13802006fc13d9beeb3",
+          "json": "2d2660a3c57c9999f2608490633b0510fbe0ddecb47752f1dc9f1e3b26031ae6",
+          "pdf": "38283aba8255d7c29ef3216ecd409487b2600ebf43bca0d802f59dbc1d77f351"
+        }
+      },
+      {
+        "mode": "fast",
+        "folder": "outputs\\final-validation-20261210\\browser-run-r5\\downloads\\image-0-fast",
+        "sha256": {
+          "png": "99f72baad31f20a1271a31a6d5de8228d1f8024479b589cf7d9455355fd0f782",
+          "csv": "2655e13543d5058952530cf29b7ee350d1c410933279f350acdec44847560341",
+          "json": "cbe6139b00e1067647c9bb96eef39beeaae3fc7913fb3580fa04fda7d88d384c",
+          "pdf": "d03d43c71c708093e192486541b55f8ed56d305c1d51aa31036557882ff6f997"
+        }
+      },
+      {
+        "mode": "detailed",
+        "folder": "outputs\\final-validation-20261210\\browser-run-r5\\downloads\\image-0-detailed",
+        "sha256": {
+          "png": "f3cb94551778a1c597b780817c56acaddad0fbd10b1f33dd949b915a7bd326a4",
+          "csv": "083e89337c5303254e09423a65cdcc639f8340a24feaa513a02335589ff1cea9",
+          "json": "c0e0af75b2b04471a64703a3ef880c1b95c0078ae517b92c9fa8d85957a40d31",
+          "pdf": "19e4e72c52d24edd0a30aa40ced4d284ab7b74c68aa07fe24b0b567a59db9f06"
+        }
+      },
+      {
+        "mode": "balanced",
+        "folder": "outputs\\final-validation-20261210\\browser-run-r5\\downloads\\image-1-balanced",
+        "sha256": {
+          "png": "64887b8b851212e0d74e25f4ed47674adfc3b763bad9f20b78fae10f0815302a",
+          "csv": "b21d42bc9ba97da5f730162bd6123653475fb977c2f3ca2d5bf526691c97968e",
+          "json": "0ab477a183a9dde664ad5b1e8966b3ef9e616248e1b939d3c316b96fceff4b49",
+          "pdf": "1b622f94b0f43dd8b0178b94219f9deca750d46ff66900a4387a36e19244909a"
+        }
+      },
+      {
+        "mode": "fast",
+        "folder": "outputs\\final-validation-20261210\\browser-run-r5\\downloads\\image-1-fast",
+        "sha256": {
+          "png": "ec896e533931214a6c107cbb66d299d3d05aaeb1dfa6a5caad0db77c7ae0ac65",
+          "csv": "7b11f91efd9db2c0914c78aff9e3103771fc8eb1283013790fc4aff67716f403",
+          "json": "7089a1e7725ec638f454428d4773af690449e0d15d7654e97b1b4c68b9b1c80b",
+          "pdf": "b7487b58672836549b371f6e7432cf9b72abfeb17186e9fb9b5fe83456c1f41d"
+        }
+      },
+      {
+        "mode": "detailed",
+        "folder": "outputs\\final-validation-20261210\\browser-run-r5\\downloads\\image-1-detailed",
+        "sha256": {
+          "png": "2cee86d571899293e8599153b2ed65d14fd582e42659037ac90909462f0a2fde",
+          "csv": "e39f98ecaa4cf8257ea617ec6fe34d38f8c9784d32df5ce81ee0bd472914221a",
+          "json": "718777697bcd69e818fc29a479ad3a3a45fb5ecdb843ee6f1ec12795d55225ce",
+          "pdf": "a7fb7aa5c21d6c635929d005fab4b9f5ace0fb6992ce700617a470db44fa754c"
+        }
+      }
+    ],
+    "webcam_modes": [
+      "balanced",
+      "detailed",
+      "fast"
+    ],
+    "recorded_attempts": [
+      {
+        "path": "outputs/final-validation-20261210/browser-run-r1/acceptance.json",
+        "status": "failed"
+      },
+      {
+        "path": "outputs/final-validation-20261210/browser-run-r10/acceptance.json",
+        "status": "passed_remaining_components_qualified_exports"
+      },
+      {
+        "path": "outputs/final-validation-20261210/browser-run-r2/acceptance.json",
+        "status": "failed"
+      },
+      {
+        "path": "outputs/final-validation-20261210/browser-run-r3/acceptance.json",
+        "status": "failed"
+      },
+      {
+        "path": "outputs/final-validation-20261210/browser-run-r4/acceptance.json",
+        "status": "failed"
+      },
+      {
+        "path": "outputs/final-validation-20261210/browser-run-r5/acceptance.json",
+        "status": "failed"
+      },
+      {
+        "path": "outputs/final-validation-20261210/browser-run-r6/acceptance.json",
+        "status": "failed"
+      },
+      {
+        "path": "outputs/final-validation-20261210/browser-run-r7/acceptance.json",
+        "status": "failed"
+      },
+      {
+        "path": "outputs/final-validation-20261210/browser-run-r8/acceptance.json",
+        "status": "failed"
+      },
+      {
+        "path": "outputs/final-validation-20261210/browser-run-r9/acceptance.json",
+        "status": "failed"
+      }
+    ],
+    "resources": {
+      "summary": "outputs\\final-validation-20261210\\browser-run-r7\\resources\\summary.json",
+      "sample_count": 80,
+      "measurements": {
+        "server": {
+          "cpu_one_core_percent": {
+            "valid_samples": 77,
+            "minimum": 0.6249844628989091,
+            "median": 288.0974233058924,
+            "maximum": 371.5115211901312,
+            "first": 85.92975773189683,
+            "last": 1.2498951837775036
+          },
+          "cpu_machine_capacity_percent": {
+            "valid_samples": 77,
+            "minimum": 0.07812305786236363,
+            "median": 36.01217791323655,
+            "maximum": 46.4389401487664,
+            "first": 10.741219716487103,
+            "last": 0.15623689797218795
+          },
+          "rss_sum_bytes": {
+            "valid_samples": 80,
+            "minimum": 756903936,
+            "median": 875079680.0,
+            "maximum": 1346871296,
+            "first": 871616512,
+            "last": 829964288
+          },
+          "private_sum_bytes": {
+            "valid_samples": 80,
+            "minimum": 1369980928,
+            "median": 1511204864.0,
+            "maximum": 2021408768,
+            "first": 1484328960,
+            "last": 1455919104
+          }
+        },
+        "chrome": {
+          "cpu_one_core_percent": {
+            "valid_samples": 79,
+            "minimum": 0.0,
+            "median": 20.936129938973625,
+            "maximum": 72.80538982742844,
+            "first": 23.747860318633307,
+            "last": 54.995388086210156
+          },
+          "cpu_machine_capacity_percent": {
+            "valid_samples": 79,
+            "minimum": 0.0,
+            "median": 2.617016242371703,
+            "maximum": 9.100673728428555,
+            "first": 2.9684825398291634,
+            "last": 6.8744235107762695
+          },
+          "rss_sum_bytes": {
+            "valid_samples": 80,
+            "minimum": 712876032,
+            "median": 927846400.0,
+            "maximum": 1204744192,
+            "first": 712876032,
+            "last": 1204744192
+          },
+          "private_sum_bytes": {
+            "valid_samples": 80,
+            "minimum": 366972928,
+            "median": 381806592.0,
+            "maximum": 519405568,
+            "first": 380727296,
+            "last": 489570304
+          }
+        }
+      },
+      "definitions": {
+        "cpu_one_core_percent": "100 percent = one logical CPU, calculated from process user+system time deltas",
+        "cpu_machine_capacity_percent": "one-core percent divided by the number of logical CPUs",
+        "first_or_changed_membership_cpu": "null: no comparable complete interval; not zero consumption",
+        "rss_sum_bytes": "sum of resident working sets, including shared pages; not unique allocated RAM",
+        "private_sum_bytes": "sum of platform private-allocation counters when exposed; otherwise null",
+        "scope": "only explicitly selected process roots and their current descendants; not whole-machine load attribution",
+        "claims": "descriptive samples, no proof of thermal cause, memory leak, physical camera accuracy or bounded transport latency"
+      }
+    }
+  },
+  "server_health": {
+    "status": 200,
+    "body": "ok"
+  },
+  "localhost_health": {
+    "status": 200,
+    "body": "ok"
+  },
+  "physical_webcam_validated": false,
+  "precision_recall_on_unannotated_videos": null
+}

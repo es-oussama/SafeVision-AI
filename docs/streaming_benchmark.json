@@ -1,0 +1,1494 @@
+{
+  "schema_version": 1,
+  "measured_at": "2026-12-04T16:16:45.122653+00:00",
+  "measurement_origin": "this_local_computer_NOT_Colab",
+  "scope": "real_video_function_and_latency_NOT_accuracy_MOTA_or_true_unique_worker_evaluation",
+  "cpu": "11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz",
+  "threads": 4,
+  "physical_cores": 4,
+  "logical_cores": 8,
+  "ram_gib": 15.7,
+  "os": "Windows-10-10.0.26200-SP0",
+  "python": "3.11.9",
+  "confidence": 0.25,
+  "nms_iou": 0.45,
+  "every_n": 1,
+  "warmup_runs_per_model_per_source": 2,
+  "model_loading_excluded_from_processing_fps": true,
+  "models_loaded_once_and_reused": true,
+  "model_load_times": {
+    "fast": {
+      "constructor_seconds": 12.029899599961936,
+      "checkpoint_load_ms": 214.16680002585053
+    },
+    "balanced": {
+      "constructor_seconds": 0.21426109992899,
+      "checkpoint_load_ms": 206.96539990603924
+    },
+    "detailed": {
+      "constructor_seconds": 0.2989006999414414,
+      "checkpoint_load_ms": 293.3311000233516
+    }
+  },
+  "tracker_backend_warmup_seconds": 0.1100954000139609,
+  "warmups": [
+    {
+      "mode": "fast",
+      "source_id": "video_1",
+      "runs": 2,
+      "elapsed_seconds": 9.149491999996826
+    },
+    {
+      "mode": "fast",
+      "source_id": "video_2",
+      "runs": 2,
+      "elapsed_seconds": 0.23505930008832365
+    },
+    {
+      "mode": "fast",
+      "source_id": "video_3",
+      "runs": 2,
+      "elapsed_seconds": 0.22978230006992817
+    },
+    {
+      "mode": "balanced",
+      "source_id": "video_1",
+      "runs": 2,
+      "elapsed_seconds": 0.7627943999832496
+    },
+    {
+      "mode": "balanced",
+      "source_id": "video_2",
+      "runs": 2,
+      "elapsed_seconds": 0.35376320010982454
+    },
+    {
+      "mode": "balanced",
+      "source_id": "video_3",
+      "runs": 2,
+      "elapsed_seconds": 0.3535711000440642
+    },
+    {
+      "mode": "detailed",
+      "source_id": "video_1",
+      "runs": 2,
+      "elapsed_seconds": 1.1158501000609249
+    },
+    {
+      "mode": "detailed",
+      "source_id": "video_2",
+      "runs": 2,
+      "elapsed_seconds": 0.7866523000411689
+    },
+    {
+      "mode": "detailed",
+      "source_id": "video_3",
+      "runs": 2,
+      "elapsed_seconds": 0.8087407000130042
+    }
+  ],
+  "repetitions": 1,
+  "mode_orders": [
+    [
+      "fast",
+      "balanced",
+      "detailed"
+    ]
+  ],
+  "sources": [
+    {
+      "id": "video_1",
+      "path": "D:\\SafeVision-AI\\outputs\\streaming\\sources\\indoor_workers-clip.mp4",
+      "file_name": "indoor_workers-clip.mp4",
+      "sha256": "afbb204d522d494e9b7b949e5df3ec2cacf3213f79366dc5187b3d795cafb6b7",
+      "size_bytes": 913494
+    },
+    {
+      "id": "video_2",
+      "path": "D:\\SafeVision-AI\\outputs\\streaming\\sources\\outdoor_workers-clip.mp4",
+      "file_name": "outdoor_workers-clip.mp4",
+      "sha256": "2dafe87e42292bbeb1070b26c05a6c72598a0fff5ee002ccd557159c83fad3ce",
+      "size_bytes": 514012
+    },
+    {
+      "id": "video_3",
+      "path": "D:\\SafeVision-AI\\outputs\\streaming\\sources\\building_site-clip.mp4",
+      "file_name": "building_site-clip.mp4",
+      "sha256": "c54d00c887135ed93455ecb6adc58f3a5e06837858ed9297a9909af773b79a4d",
+      "size_bytes": 1946158
+    }
+  ],
+  "jobs": [
+    {
+      "id": "video_1-fast-tracking-true-repeat-1",
+      "status": "passed",
+      "source_id": "video_1",
+      "mode": "fast",
+      "tracking_enabled": true,
+      "repetition": 1,
+      "model": {
+        "architecture": "YOLOv8n",
+        "parameters": 3138489,
+        "stem_channels": 16,
+        "architecture_verified_from": "loaded modules and parameter tensor shapes",
+        "mode": "fast",
+        "checkpoint": "best_v1.pt",
+        "sha256": "97983e18cfd032c94887b5ffe7886434229b09cfccc965e9a363c3441ade735c",
+        "size_bytes": 6476714,
+        "classes": {
+          "0": "Hardhat",
+          "1": "Person",
+          "2": "Safety Vest"
+        },
+        "input_size": 416,
+        "device": "cpu",
+        "threads": 4,
+        "torch": "2.9.1+cpu",
+        "ultralytics": "8.4.219",
+        "checkpoint_ultralytics": "8.4.219",
+        "load_ms": 214.16680002585053
+      },
+      "parameters": {
+        "confidence": 0.25,
+        "nms_iou": 0.45,
+        "every_n": 1,
+        "tracking": true
+      },
+      "frames_written": 144,
+      "frames_analyzed": 144,
+      "wall_seconds": 25.888709800085053,
+      "processing_fps": 5.562270237179874,
+      "analyzed_frames_per_second": 5.562270237179874,
+      "media": {
+        "frame_timing": "CFR_verified_from_decoded_presentation_timestamps",
+        "source_metadata_fps": 23.976023976023978,
+        "source_average_fps": 23.976023976023978,
+        "source_fps_measured_from_pts": 23.976023976023974,
+        "output_fps_measured_from_pts": 23.976,
+        "source_audio_streams": 1,
+        "output_audio_streams": 1,
+        "vfr_policy": "source_PTS_and_last_frame_duration_preserved_with_PyAV_libx264_then_stream_copy"
+      },
+      "durations": {
+        "source_video_seconds": 6.006,
+        "output_video_seconds": 6.0060060060060065,
+        "duration_error_seconds": 6.006006006309406e-06,
+        "source_container_seconds": 6.006,
+        "output_container_seconds": 6.006006
+      },
+      "timing_metrics": {
+        "source_probe_seconds": 0.7729540000436828,
+        "opencv_decode_seconds": 0.1407509995624423,
+        "analysis_seconds_total": 18.081513000652194,
+        "tracking_seconds_total": 0.3560756996739656,
+        "tracked_annotation_seconds": 2.3540096996584907,
+        "intermediate_write_seconds": 1.1321918993489817,
+        "final_encoding_seconds": 1.9536690999520943,
+        "output_validation_seconds": 0.8623201000737026,
+        "publish_seconds": 0.011954299989156425,
+        "opencv_decode_throughput_fps": 1023.0833205281524,
+        "network_inference_total_ms": 13797.388999490067,
+        "network_inference_mean_ms": 95.81520138534769,
+        "network_inference_throughput_fps": 10.436757273808983,
+        "detector_seconds_total": 15.593192400294356,
+        "encoding_seconds_total": 3.085860999301076,
+        "model_load_seconds_included": false,
+        "checkpoint_load_seconds": 0.21416680002585053,
+        "definitions": "decode throughput times OpenCV reads only; network FPS is reciprocal of summed forward time; wall processing FPS includes source probing, analysis, tracking, encoding, validation and publication"
+      },
+      "detection_totals": {
+        "person": 266,
+        "hardhat": 191,
+        "safety_vest": 270,
+        "scope": "sum_of_detections_in_analyzed_frames_not_distinct_objects"
+      },
+      "tracking": {
+        "enabled": true,
+        "scope": "observed_person_track_ids_not_real_unique_workers",
+        "equipment_scope": "cumulative_frame_detections_only_no_unique_equipment_count",
+        "observed_person_track_count": 3,
+        "observed_person_track_ids": [
+          "16cd4cdf-7002-4e9c-829d-ff9d459c48a0:T0001",
+          "16cd4cdf-7002-4e9c-829d-ff9d459c48a0:T0002",
+          "16cd4cdf-7002-4e9c-829d-ff9d459c48a0:T0003"
+        ],
+        "cumulative_person_detections": 266,
+        "events": [
+          {
+            "event_id": "16cd4cdf-7002-4e9c-829d-ff9d459c48a0:E000001",
+            "session_id": "16cd4cdf-7002-4e9c-829d-ff9d459c48a0",
+            "session_track_id": "16cd4cdf-7002-4e9c-829d-ff9d459c48a0:T0002",
+            "local_id": 2,
+            "timestamp_seconds": 0.5005,
+            "first_observed_seconds": 0.0,
+            "status": "check_hardhat",
+            "consecutive_observations": 13,
+            "scope": "temporally_confirmed_equipment_not_detected_human_review_not_proven_non_compliance"
+          }
+        ],
+        "review_event_count": 1
+      },
+      "exports": {
+        "annotated.mp4": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_1-fast-tracking-true-repeat-1\\annotated.mp4",
+        "analysis.csv": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_1-fast-tracking-true-repeat-1\\analysis.csv",
+        "analysis.json": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_1-fast-tracking-true-repeat-1\\analysis.json"
+      }
+    },
+    {
+      "id": "video_2-fast-tracking-true-repeat-1",
+      "status": "passed",
+      "source_id": "video_2",
+      "mode": "fast",
+      "tracking_enabled": true,
+      "repetition": 1,
+      "model": {
+        "architecture": "YOLOv8n",
+        "parameters": 3138489,
+        "stem_channels": 16,
+        "architecture_verified_from": "loaded modules and parameter tensor shapes",
+        "mode": "fast",
+        "checkpoint": "best_v1.pt",
+        "sha256": "97983e18cfd032c94887b5ffe7886434229b09cfccc965e9a363c3441ade735c",
+        "size_bytes": 6476714,
+        "classes": {
+          "0": "Hardhat",
+          "1": "Person",
+          "2": "Safety Vest"
+        },
+        "input_size": 416,
+        "device": "cpu",
+        "threads": 4,
+        "torch": "2.9.1+cpu",
+        "ultralytics": "8.4.219",
+        "checkpoint_ultralytics": "8.4.219",
+        "load_ms": 214.16680002585053
+      },
+      "parameters": {
+        "confidence": 0.25,
+        "nms_iou": 0.45,
+        "every_n": 1,
+        "tracking": true
+      },
+      "frames_written": 150,
+      "frames_analyzed": 150,
+      "wall_seconds": 25.674335499992594,
+      "processing_fps": 5.842410215448157,
+      "analyzed_frames_per_second": 5.842410215448157,
+      "media": {
+        "frame_timing": "CFR_verified_from_decoded_presentation_timestamps",
+        "source_metadata_fps": 25.0,
+        "source_average_fps": 25.0,
+        "source_fps_measured_from_pts": 25.0,
+        "output_fps_measured_from_pts": 25.0,
+        "source_audio_streams": 0,
+        "output_audio_streams": 0,
+        "vfr_policy": "source_PTS_and_last_frame_duration_preserved_with_PyAV_libx264_then_stream_copy"
+      },
+      "durations": {
+        "source_video_seconds": 6.0,
+        "output_video_seconds": 6.0,
+        "duration_error_seconds": 0.0,
+        "source_container_seconds": 6.0,
+        "output_container_seconds": 6.0
+      },
+      "timing_metrics": {
+        "source_probe_seconds": 0.5821482000174001,
+        "opencv_decode_seconds": 0.15197249921038747,
+        "analysis_seconds_total": 18.226822100230493,
+        "tracking_seconds_total": 0.4102551994146779,
+        "tracked_annotation_seconds": 2.9237604992231354,
+        "intermediate_write_seconds": 1.1043740010354668,
+        "final_encoding_seconds": 1.3804331000428647,
+        "output_validation_seconds": 0.719112699967809,
+        "publish_seconds": 0.005591399967670441,
+        "opencv_decode_throughput_fps": 987.0206832115277,
+        "network_inference_total_ms": 13342.37130114343,
+        "network_inference_mean_ms": 88.94914200762287,
+        "network_inference_throughput_fps": 11.24237938027891,
+        "detector_seconds_total": 15.156887900549918,
+        "encoding_seconds_total": 2.4848071010783315,
+        "model_load_seconds_included": false,
+        "checkpoint_load_seconds": 0.21416680002585053,
+        "definitions": "decode throughput times OpenCV reads only; network FPS is reciprocal of summed forward time; wall processing FPS includes source probing, analysis, tracking, encoding, validation and publication"
+      },
+      "detection_totals": {
+        "person": 393,
+        "hardhat": 294,
+        "safety_vest": 310,
+        "scope": "sum_of_detections_in_analyzed_frames_not_distinct_objects"
+      },
+      "tracking": {
+        "enabled": true,
+        "scope": "observed_person_track_ids_not_real_unique_workers",
+        "equipment_scope": "cumulative_frame_detections_only_no_unique_equipment_count",
+        "observed_person_track_count": 5,
+        "observed_person_track_ids": [
+          "f0a523b0-18cb-4069-b3cb-af8d79967254:T0001",
+          "f0a523b0-18cb-4069-b3cb-af8d79967254:T0002",
+          "f0a523b0-18cb-4069-b3cb-af8d79967254:T0003",
+          "f0a523b0-18cb-4069-b3cb-af8d79967254:T0004",
+          "f0a523b0-18cb-4069-b3cb-af8d79967254:T0005"
+        ],
+        "cumulative_person_detections": 393,
+        "events": [
+          {
+            "event_id": "f0a523b0-18cb-4069-b3cb-af8d79967254:E000001",
+            "session_id": "f0a523b0-18cb-4069-b3cb-af8d79967254",
+            "session_track_id": "f0a523b0-18cb-4069-b3cb-af8d79967254:T0003",
+            "local_id": 3,
+            "timestamp_seconds": 2.32,
+            "first_observed_seconds": 1.8,
+            "status": "check_equipment",
+            "consecutive_observations": 14,
+            "scope": "temporally_confirmed_equipment_not_detected_human_review_not_proven_non_compliance"
+          },
+          {
+            "event_id": "f0a523b0-18cb-4069-b3cb-af8d79967254:E000002",
+            "session_id": "f0a523b0-18cb-4069-b3cb-af8d79967254",
+            "session_track_id": "f0a523b0-18cb-4069-b3cb-af8d79967254:T0004",
+            "local_id": 4,
+            "timestamp_seconds": 2.88,
+            "first_observed_seconds": 2.36,
+            "status": "check_equipment",
+            "consecutive_observations": 14,
+            "scope": "temporally_confirmed_equipment_not_detected_human_review_not_proven_non_compliance"
+          }
+        ],
+        "review_event_count": 2
+      },
+      "exports": {
+        "annotated.mp4": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_2-fast-tracking-true-repeat-1\\annotated.mp4",
+        "analysis.csv": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_2-fast-tracking-true-repeat-1\\analysis.csv",
+        "analysis.json": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_2-fast-tracking-true-repeat-1\\analysis.json"
+      }
+    },
+    {
+      "id": "video_3-fast-tracking-true-repeat-1",
+      "status": "passed",
+      "source_id": "video_3",
+      "mode": "fast",
+      "tracking_enabled": true,
+      "repetition": 1,
+      "model": {
+        "architecture": "YOLOv8n",
+        "parameters": 3138489,
+        "stem_channels": 16,
+        "architecture_verified_from": "loaded modules and parameter tensor shapes",
+        "mode": "fast",
+        "checkpoint": "best_v1.pt",
+        "sha256": "97983e18cfd032c94887b5ffe7886434229b09cfccc965e9a363c3441ade735c",
+        "size_bytes": 6476714,
+        "classes": {
+          "0": "Hardhat",
+          "1": "Person",
+          "2": "Safety Vest"
+        },
+        "input_size": 416,
+        "device": "cpu",
+        "threads": 4,
+        "torch": "2.9.1+cpu",
+        "ultralytics": "8.4.219",
+        "checkpoint_ultralytics": "8.4.219",
+        "load_ms": 214.16680002585053
+      },
+      "parameters": {
+        "confidence": 0.25,
+        "nms_iou": 0.45,
+        "every_n": 1,
+        "tracking": true
+      },
+      "frames_written": 131,
+      "frames_analyzed": 131,
+      "wall_seconds": 25.06294909992721,
+      "processing_fps": 5.226839007560386,
+      "analyzed_frames_per_second": 5.226839007560386,
+      "media": {
+        "frame_timing": "CFR_verified_from_decoded_presentation_timestamps",
+        "source_metadata_fps": 25.0,
+        "source_average_fps": 25.0,
+        "source_fps_measured_from_pts": 25.0,
+        "output_fps_measured_from_pts": 25.0,
+        "source_audio_streams": 1,
+        "output_audio_streams": 1,
+        "vfr_policy": "source_PTS_and_last_frame_duration_preserved_with_PyAV_libx264_then_stream_copy"
+      },
+      "durations": {
+        "source_video_seconds": 5.24,
+        "output_video_seconds": 5.24,
+        "duration_error_seconds": 0.0,
+        "source_container_seconds": 5.24,
+        "output_container_seconds": 5.24
+      },
+      "timing_metrics": {
+        "source_probe_seconds": 1.193240899941884,
+        "opencv_decode_seconds": 0.1548270006896928,
+        "analysis_seconds_total": 16.52332920022309,
+        "tracking_seconds_total": 0.34834580041933805,
+        "tracked_annotation_seconds": 1.7665721997618675,
+        "intermediate_write_seconds": 1.2092870007036254,
+        "final_encoding_seconds": 2.7909902000101283,
+        "output_validation_seconds": 0.8902342999354005,
+        "publish_seconds": 0.012609399971552193,
+        "opencv_decode_throughput_fps": 846.1056496376409,
+        "network_inference_total_ms": 13007.31470005121,
+        "network_inference_mean_ms": 99.29247862634512,
+        "network_inference_throughput_fps": 10.071256290853349,
+        "detector_seconds_total": 14.672650899388827,
+        "encoding_seconds_total": 4.000277200713754,
+        "model_load_seconds_included": false,
+        "checkpoint_load_seconds": 0.21416680002585053,
+        "definitions": "decode throughput times OpenCV reads only; network FPS is reciprocal of summed forward time; wall processing FPS includes source probing, analysis, tracking, encoding, validation and publication"
+      },
+      "detection_totals": {
+        "person": 238,
+        "hardhat": 10,
+        "safety_vest": 0,
+        "scope": "sum_of_detections_in_analyzed_frames_not_distinct_objects"
+      },
+      "tracking": {
+        "enabled": true,
+        "scope": "observed_person_track_ids_not_real_unique_workers",
+        "equipment_scope": "cumulative_frame_detections_only_no_unique_equipment_count",
+        "observed_person_track_count": 6,
+        "observed_person_track_ids": [
+          "8cc9e62e-b1a5-47d8-a3af-092ed1e0b8f9:T0001",
+          "8cc9e62e-b1a5-47d8-a3af-092ed1e0b8f9:T0002",
+          "8cc9e62e-b1a5-47d8-a3af-092ed1e0b8f9:T0003",
+          "8cc9e62e-b1a5-47d8-a3af-092ed1e0b8f9:T0004",
+          "8cc9e62e-b1a5-47d8-a3af-092ed1e0b8f9:T0005",
+          "8cc9e62e-b1a5-47d8-a3af-092ed1e0b8f9:T0006"
+        ],
+        "cumulative_person_detections": 238,
+        "events": [
+          {
+            "event_id": "8cc9e62e-b1a5-47d8-a3af-092ed1e0b8f9:E000001",
+            "session_id": "8cc9e62e-b1a5-47d8-a3af-092ed1e0b8f9",
+            "session_track_id": "8cc9e62e-b1a5-47d8-a3af-092ed1e0b8f9:T0001",
+            "local_id": 1,
+            "timestamp_seconds": 0.52,
+            "first_observed_seconds": 0.0,
+            "status": "check_equipment",
+            "consecutive_observations": 14,
+            "scope": "temporally_confirmed_equipment_not_detected_human_review_not_proven_non_compliance"
+          },
+          {
+            "event_id": "8cc9e62e-b1a5-47d8-a3af-092ed1e0b8f9:E000002",
+            "session_id": "8cc9e62e-b1a5-47d8-a3af-092ed1e0b8f9",
+            "session_track_id": "8cc9e62e-b1a5-47d8-a3af-092ed1e0b8f9:T0004",
+            "local_id": 4,
+            "timestamp_seconds": 4.44,
+            "first_observed_seconds": 3.92,
+            "status": "check_equipment",
+            "consecutive_observations": 14,
+            "scope": "temporally_confirmed_equipment_not_detected_human_review_not_proven_non_compliance"
+          }
+        ],
+        "review_event_count": 2
+      },
+      "exports": {
+        "annotated.mp4": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_3-fast-tracking-true-repeat-1\\annotated.mp4",
+        "analysis.csv": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_3-fast-tracking-true-repeat-1\\analysis.csv",
+        "analysis.json": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_3-fast-tracking-true-repeat-1\\analysis.json"
+      }
+    },
+    {
+      "id": "video_1-balanced-tracking-true-repeat-1",
+      "status": "passed",
+      "source_id": "video_1",
+      "mode": "balanced",
+      "tracking_enabled": true,
+      "repetition": 1,
+      "model": {
+        "architecture": "YOLOv8n",
+        "parameters": 3138489,
+        "stem_channels": 16,
+        "architecture_verified_from": "loaded modules and parameter tensor shapes",
+        "mode": "balanced",
+        "checkpoint": "best_v2.pt",
+        "sha256": "a2be9dc1802016ba356589570fac89963a0cec60dcbc003f1160f878b6c540bc",
+        "size_bytes": 6507626,
+        "classes": {
+          "0": "Hardhat",
+          "1": "Person",
+          "2": "Safety Vest"
+        },
+        "input_size": 640,
+        "device": "cpu",
+        "threads": 4,
+        "torch": "2.9.1+cpu",
+        "ultralytics": "8.4.219",
+        "checkpoint_ultralytics": "8.4.219",
+        "load_ms": 206.96539990603924
+      },
+      "parameters": {
+        "confidence": 0.25,
+        "nms_iou": 0.45,
+        "every_n": 1,
+        "tracking": true
+      },
+      "frames_written": 144,
+      "frames_analyzed": 144,
+      "wall_seconds": 36.94545539992396,
+      "processing_fps": 3.8976377051315594,
+      "analyzed_frames_per_second": 3.8976377051315594,
+      "media": {
+        "frame_timing": "CFR_verified_from_decoded_presentation_timestamps",
+        "source_metadata_fps": 23.976023976023978,
+        "source_average_fps": 23.976023976023978,
+        "source_fps_measured_from_pts": 23.976023976023974,
+        "output_fps_measured_from_pts": 23.976,
+        "source_audio_streams": 1,
+        "output_audio_streams": 1,
+        "vfr_policy": "source_PTS_and_last_frame_duration_preserved_with_PyAV_libx264_then_stream_copy"
+      },
+      "durations": {
+        "source_video_seconds": 6.006,
+        "output_video_seconds": 6.0060060060060065,
+        "duration_error_seconds": 6.006006006309406e-06,
+        "source_container_seconds": 6.006,
+        "output_container_seconds": 6.006006
+      },
+      "timing_metrics": {
+        "source_probe_seconds": 0.8615763999987394,
+        "opencv_decode_seconds": 0.13890139979775995,
+        "analysis_seconds_total": 28.80994939955417,
+        "tracking_seconds_total": 0.35731659934390336,
+        "tracked_annotation_seconds": 2.5000937004806474,
+        "intermediate_write_seconds": 1.1036947998218238,
+        "final_encoding_seconds": 2.0950791999930516,
+        "output_validation_seconds": 0.9082007000688463,
+        "publish_seconds": 0.008924899972043931,
+        "opencv_decode_throughput_fps": 1036.7066149777006,
+        "network_inference_total_ms": 24046.407400514,
+        "network_inference_mean_ms": 166.98894028134723,
+        "network_inference_throughput_fps": 5.988420540397313,
+        "detector_seconds_total": 26.152698798803613,
+        "encoding_seconds_total": 3.1987739998148754,
+        "model_load_seconds_included": false,
+        "checkpoint_load_seconds": 0.20696539990603924,
+        "definitions": "decode throughput times OpenCV reads only; network FPS is reciprocal of summed forward time; wall processing FPS includes source probing, analysis, tracking, encoding, validation and publication"
+      },
+      "detection_totals": {
+        "person": 277,
+        "hardhat": 166,
+        "safety_vest": 268,
+        "scope": "sum_of_detections_in_analyzed_frames_not_distinct_objects"
+      },
+      "tracking": {
+        "enabled": true,
+        "scope": "observed_person_track_ids_not_real_unique_workers",
+        "equipment_scope": "cumulative_frame_detections_only_no_unique_equipment_count",
+        "observed_person_track_count": 5,
+        "observed_person_track_ids": [
+          "e62bb634-bf4b-403b-ab52-444d037207d3:T0001",
+          "e62bb634-bf4b-403b-ab52-444d037207d3:T0002",
+          "e62bb634-bf4b-403b-ab52-444d037207d3:T0003",
+          "e62bb634-bf4b-403b-ab52-444d037207d3:T0004",
+          "e62bb634-bf4b-403b-ab52-444d037207d3:T0005"
+        ],
+        "cumulative_person_detections": 277,
+        "events": [
+          {
+            "event_id": "e62bb634-bf4b-403b-ab52-444d037207d3:E000001",
+            "session_id": "e62bb634-bf4b-403b-ab52-444d037207d3",
+            "session_track_id": "e62bb634-bf4b-403b-ab52-444d037207d3:T0002",
+            "local_id": 2,
+            "timestamp_seconds": 0.5005,
+            "first_observed_seconds": 0.0,
+            "status": "check_hardhat",
+            "consecutive_observations": 13,
+            "scope": "temporally_confirmed_equipment_not_detected_human_review_not_proven_non_compliance"
+          }
+        ],
+        "review_event_count": 1
+      },
+      "exports": {
+        "annotated.mp4": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_1-balanced-tracking-true-repeat-1\\annotated.mp4",
+        "analysis.csv": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_1-balanced-tracking-true-repeat-1\\analysis.csv",
+        "analysis.json": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_1-balanced-tracking-true-repeat-1\\analysis.json"
+      }
+    },
+    {
+      "id": "video_2-balanced-tracking-true-repeat-1",
+      "status": "passed",
+      "source_id": "video_2",
+      "mode": "balanced",
+      "tracking_enabled": true,
+      "repetition": 1,
+      "model": {
+        "architecture": "YOLOv8n",
+        "parameters": 3138489,
+        "stem_channels": 16,
+        "architecture_verified_from": "loaded modules and parameter tensor shapes",
+        "mode": "balanced",
+        "checkpoint": "best_v2.pt",
+        "sha256": "a2be9dc1802016ba356589570fac89963a0cec60dcbc003f1160f878b6c540bc",
+        "size_bytes": 6507626,
+        "classes": {
+          "0": "Hardhat",
+          "1": "Person",
+          "2": "Safety Vest"
+        },
+        "input_size": 640,
+        "device": "cpu",
+        "threads": 4,
+        "torch": "2.9.1+cpu",
+        "ultralytics": "8.4.219",
+        "checkpoint_ultralytics": "8.4.219",
+        "load_ms": 206.96539990603924
+      },
+      "parameters": {
+        "confidence": 0.25,
+        "nms_iou": 0.45,
+        "every_n": 1,
+        "tracking": true
+      },
+      "frames_written": 150,
+      "frames_analyzed": 150,
+      "wall_seconds": 37.47426639997866,
+      "processing_fps": 4.002746802271903,
+      "analyzed_frames_per_second": 4.002746802271903,
+      "media": {
+        "frame_timing": "CFR_verified_from_decoded_presentation_timestamps",
+        "source_metadata_fps": 25.0,
+        "source_average_fps": 25.0,
+        "source_fps_measured_from_pts": 25.0,
+        "output_fps_measured_from_pts": 25.0,
+        "source_audio_streams": 0,
+        "output_audio_streams": 0,
+        "vfr_policy": "source_PTS_and_last_frame_duration_preserved_with_PyAV_libx264_then_stream_copy"
+      },
+      "durations": {
+        "source_video_seconds": 6.0,
+        "output_video_seconds": 6.0,
+        "duration_error_seconds": 0.0,
+        "source_container_seconds": 6.0,
+        "output_container_seconds": 6.0
+      },
+      "timing_metrics": {
+        "source_probe_seconds": 0.6149172000586987,
+        "opencv_decode_seconds": 0.1537289002444595,
+        "analysis_seconds_total": 30.20359729952179,
+        "tracking_seconds_total": 0.37440390069969,
+        "tracked_annotation_seconds": 2.373559399973601,
+        "intermediate_write_seconds": 1.1264366002287716,
+        "final_encoding_seconds": 1.8119418000569567,
+        "output_validation_seconds": 0.6365181999281049,
+        "publish_seconds": 0.004886700073257089,
+        "opencv_decode_throughput_fps": 975.743661481154,
+        "network_inference_total_ms": 25472.641899250448,
+        "network_inference_mean_ms": 169.81761266166964,
+        "network_inference_throughput_fps": 5.888670699854414,
+        "detector_seconds_total": 27.68546019878704,
+        "encoding_seconds_total": 2.9383784002857283,
+        "model_load_seconds_included": false,
+        "checkpoint_load_seconds": 0.20696539990603924,
+        "definitions": "decode throughput times OpenCV reads only; network FPS is reciprocal of summed forward time; wall processing FPS includes source probing, analysis, tracking, encoding, validation and publication"
+      },
+      "detection_totals": {
+        "person": 312,
+        "hardhat": 285,
+        "safety_vest": 248,
+        "scope": "sum_of_detections_in_analyzed_frames_not_distinct_objects"
+      },
+      "tracking": {
+        "enabled": true,
+        "scope": "observed_person_track_ids_not_real_unique_workers",
+        "equipment_scope": "cumulative_frame_detections_only_no_unique_equipment_count",
+        "observed_person_track_count": 3,
+        "observed_person_track_ids": [
+          "d888da38-5432-4cb8-b100-b78d18968340:T0001",
+          "d888da38-5432-4cb8-b100-b78d18968340:T0002",
+          "d888da38-5432-4cb8-b100-b78d18968340:T0003"
+        ],
+        "cumulative_person_detections": 312,
+        "events": [
+          {
+            "event_id": "d888da38-5432-4cb8-b100-b78d18968340:E000001",
+            "session_id": "d888da38-5432-4cb8-b100-b78d18968340",
+            "session_track_id": "d888da38-5432-4cb8-b100-b78d18968340:T0001",
+            "local_id": 1,
+            "timestamp_seconds": 3.52,
+            "first_observed_seconds": 3.0,
+            "status": "check_vest",
+            "consecutive_observations": 14,
+            "scope": "temporally_confirmed_equipment_not_detected_human_review_not_proven_non_compliance"
+          }
+        ],
+        "review_event_count": 1
+      },
+      "exports": {
+        "annotated.mp4": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_2-balanced-tracking-true-repeat-1\\annotated.mp4",
+        "analysis.csv": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_2-balanced-tracking-true-repeat-1\\analysis.csv",
+        "analysis.json": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_2-balanced-tracking-true-repeat-1\\analysis.json"
+      }
+    },
+    {
+      "id": "video_3-balanced-tracking-true-repeat-1",
+      "status": "passed",
+      "source_id": "video_3",
+      "mode": "balanced",
+      "tracking_enabled": true,
+      "repetition": 1,
+      "model": {
+        "architecture": "YOLOv8n",
+        "parameters": 3138489,
+        "stem_channels": 16,
+        "architecture_verified_from": "loaded modules and parameter tensor shapes",
+        "mode": "balanced",
+        "checkpoint": "best_v2.pt",
+        "sha256": "a2be9dc1802016ba356589570fac89963a0cec60dcbc003f1160f878b6c540bc",
+        "size_bytes": 6507626,
+        "classes": {
+          "0": "Hardhat",
+          "1": "Person",
+          "2": "Safety Vest"
+        },
+        "input_size": 640,
+        "device": "cpu",
+        "threads": 4,
+        "torch": "2.9.1+cpu",
+        "ultralytics": "8.4.219",
+        "checkpoint_ultralytics": "8.4.219",
+        "load_ms": 206.96539990603924
+      },
+      "parameters": {
+        "confidence": 0.25,
+        "nms_iou": 0.45,
+        "every_n": 1,
+        "tracking": true
+      },
+      "frames_written": 131,
+      "frames_analyzed": 131,
+      "wall_seconds": 33.216779400012456,
+      "processing_fps": 3.943789926844951,
+      "analyzed_frames_per_second": 3.943789926844951,
+      "media": {
+        "frame_timing": "CFR_verified_from_decoded_presentation_timestamps",
+        "source_metadata_fps": 25.0,
+        "source_average_fps": 25.0,
+        "source_fps_measured_from_pts": 25.0,
+        "output_fps_measured_from_pts": 25.0,
+        "source_audio_streams": 1,
+        "output_audio_streams": 1,
+        "vfr_policy": "source_PTS_and_last_frame_duration_preserved_with_PyAV_libx264_then_stream_copy"
+      },
+      "durations": {
+        "source_video_seconds": 5.24,
+        "output_video_seconds": 5.24,
+        "duration_error_seconds": 0.0,
+        "source_container_seconds": 5.24,
+        "output_container_seconds": 5.24
+      },
+      "timing_metrics": {
+        "source_probe_seconds": 1.1947570000775158,
+        "opencv_decode_seconds": 0.15667510055936873,
+        "analysis_seconds_total": 24.881728000356816,
+        "tracking_seconds_total": 0.3579101001378149,
+        "tracked_annotation_seconds": 2.026968100341037,
+        "intermediate_write_seconds": 1.2596944003598765,
+        "final_encoding_seconds": 2.1846150000346825,
+        "output_validation_seconds": 0.973888700013049,
+        "publish_seconds": 0.008159900084137917,
+        "opencv_decode_throughput_fps": 836.1252013389346,
+        "network_inference_total_ms": 20881.63239939604,
+        "network_inference_mean_ms": 159.40177404119115,
+        "network_inference_throughput_fps": 6.273455901071648,
+        "detector_seconds_total": 22.8008284001844,
+        "encoding_seconds_total": 3.444309400394559,
+        "model_load_seconds_included": false,
+        "checkpoint_load_seconds": 0.20696539990603924,
+        "definitions": "decode throughput times OpenCV reads only; network FPS is reciprocal of summed forward time; wall processing FPS includes source probing, analysis, tracking, encoding, validation and publication"
+      },
+      "detection_totals": {
+        "person": 260,
+        "hardhat": 24,
+        "safety_vest": 22,
+        "scope": "sum_of_detections_in_analyzed_frames_not_distinct_objects"
+      },
+      "tracking": {
+        "enabled": true,
+        "scope": "observed_person_track_ids_not_real_unique_workers",
+        "equipment_scope": "cumulative_frame_detections_only_no_unique_equipment_count",
+        "observed_person_track_count": 7,
+        "observed_person_track_ids": [
+          "e96ee6dc-a1fa-4f31-9355-cf30629e0d41:T0001",
+          "e96ee6dc-a1fa-4f31-9355-cf30629e0d41:T0002",
+          "e96ee6dc-a1fa-4f31-9355-cf30629e0d41:T0003",
+          "e96ee6dc-a1fa-4f31-9355-cf30629e0d41:T0004",
+          "e96ee6dc-a1fa-4f31-9355-cf30629e0d41:T0005",
+          "e96ee6dc-a1fa-4f31-9355-cf30629e0d41:T0006",
+          "e96ee6dc-a1fa-4f31-9355-cf30629e0d41:T0007"
+        ],
+        "cumulative_person_detections": 260,
+        "events": [
+          {
+            "event_id": "e96ee6dc-a1fa-4f31-9355-cf30629e0d41:E000001",
+            "session_id": "e96ee6dc-a1fa-4f31-9355-cf30629e0d41",
+            "session_track_id": "e96ee6dc-a1fa-4f31-9355-cf30629e0d41:T0001",
+            "local_id": 1,
+            "timestamp_seconds": 0.88,
+            "first_observed_seconds": 0.36,
+            "status": "check_equipment",
+            "consecutive_observations": 14,
+            "scope": "temporally_confirmed_equipment_not_detected_human_review_not_proven_non_compliance"
+          },
+          {
+            "event_id": "e96ee6dc-a1fa-4f31-9355-cf30629e0d41:E000002",
+            "session_id": "e96ee6dc-a1fa-4f31-9355-cf30629e0d41",
+            "session_track_id": "e96ee6dc-a1fa-4f31-9355-cf30629e0d41:T0004",
+            "local_id": 4,
+            "timestamp_seconds": 2.08,
+            "first_observed_seconds": 1.56,
+            "status": "check_equipment",
+            "consecutive_observations": 14,
+            "scope": "temporally_confirmed_equipment_not_detected_human_review_not_proven_non_compliance"
+          },
+          {
+            "event_id": "e96ee6dc-a1fa-4f31-9355-cf30629e0d41:E000003",
+            "session_id": "e96ee6dc-a1fa-4f31-9355-cf30629e0d41",
+            "session_track_id": "e96ee6dc-a1fa-4f31-9355-cf30629e0d41:T0006",
+            "local_id": 6,
+            "timestamp_seconds": 4.24,
+            "first_observed_seconds": 3.72,
+            "status": "check_equipment",
+            "consecutive_observations": 14,
+            "scope": "temporally_confirmed_equipment_not_detected_human_review_not_proven_non_compliance"
+          }
+        ],
+        "review_event_count": 3
+      },
+      "exports": {
+        "annotated.mp4": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_3-balanced-tracking-true-repeat-1\\annotated.mp4",
+        "analysis.csv": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_3-balanced-tracking-true-repeat-1\\analysis.csv",
+        "analysis.json": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_3-balanced-tracking-true-repeat-1\\analysis.json"
+      }
+    },
+    {
+      "id": "video_1-detailed-tracking-true-repeat-1",
+      "status": "passed",
+      "source_id": "video_1",
+      "mode": "detailed",
+      "tracking_enabled": true,
+      "repetition": 1,
+      "model": {
+        "architecture": "YOLOv8s",
+        "parameters": 11136761,
+        "stem_channels": 32,
+        "architecture_verified_from": "loaded modules and parameter tensor shapes",
+        "mode": "detailed",
+        "checkpoint": "best_v3.pt",
+        "sha256": "cf6568100464b3ce7a212e6b3c1446805f65ed451b3083b2c920f82baa5146aa",
+        "size_bytes": 22521258,
+        "classes": {
+          "0": "Hardhat",
+          "1": "Person",
+          "2": "Safety Vest"
+        },
+        "input_size": 640,
+        "device": "cpu",
+        "threads": 4,
+        "torch": "2.9.1+cpu",
+        "ultralytics": "8.4.219",
+        "checkpoint_ultralytics": "8.4.219",
+        "load_ms": 293.3311000233516
+      },
+      "parameters": {
+        "confidence": 0.25,
+        "nms_iou": 0.45,
+        "every_n": 1,
+        "tracking": true
+      },
+      "frames_written": 144,
+      "frames_analyzed": 144,
+      "wall_seconds": 136.96952200005762,
+      "processing_fps": 1.05132877663061,
+      "analyzed_frames_per_second": 1.05132877663061,
+      "media": {
+        "frame_timing": "CFR_verified_from_decoded_presentation_timestamps",
+        "source_metadata_fps": 23.976023976023978,
+        "source_average_fps": 23.976023976023978,
+        "source_fps_measured_from_pts": 23.976023976023974,
+        "output_fps_measured_from_pts": 23.976,
+        "source_audio_streams": 1,
+        "output_audio_streams": 1,
+        "vfr_policy": "source_PTS_and_last_frame_duration_preserved_with_PyAV_libx264_then_stream_copy"
+      },
+      "durations": {
+        "source_video_seconds": 6.006,
+        "output_video_seconds": 6.0060060060060065,
+        "duration_error_seconds": 6.006006006309406e-06,
+        "source_container_seconds": 6.006,
+        "output_container_seconds": 6.006006
+      },
+      "timing_metrics": {
+        "source_probe_seconds": 0.8318305000429973,
+        "opencv_decode_seconds": 0.16882570029702038,
+        "analysis_seconds_total": 127.40233820048161,
+        "tracking_seconds_total": 0.4106890002731234,
+        "tracked_annotation_seconds": 2.5291889001382515,
+        "intermediate_write_seconds": 1.1664023996563628,
+        "final_encoding_seconds": 3.475838999962434,
+        "output_validation_seconds": 0.8025309999939054,
+        "publish_seconds": 0.006728900014422834,
+        "opencv_decode_throughput_fps": 852.9507044641679,
+        "network_inference_total_ms": 121137.97409902327,
+        "network_inference_mean_ms": 841.2359312432171,
+        "network_inference_throughput_fps": 1.1887271606696044,
+        "detector_seconds_total": 124.82692420110106,
+        "encoding_seconds_total": 4.642241399618797,
+        "model_load_seconds_included": false,
+        "checkpoint_load_seconds": 0.2933311000233516,
+        "definitions": "decode throughput times OpenCV reads only; network FPS is reciprocal of summed forward time; wall processing FPS includes source probing, analysis, tracking, encoding, validation and publication"
+      },
+      "detection_totals": {
+        "person": 237,
+        "hardhat": 172,
+        "safety_vest": 253,
+        "scope": "sum_of_detections_in_analyzed_frames_not_distinct_objects"
+      },
+      "tracking": {
+        "enabled": true,
+        "scope": "observed_person_track_ids_not_real_unique_workers",
+        "equipment_scope": "cumulative_frame_detections_only_no_unique_equipment_count",
+        "observed_person_track_count": 3,
+        "observed_person_track_ids": [
+          "f4c2fe92-c7ae-481e-9b6e-dc2235e65154:T0001",
+          "f4c2fe92-c7ae-481e-9b6e-dc2235e65154:T0002",
+          "f4c2fe92-c7ae-481e-9b6e-dc2235e65154:T0003"
+        ],
+        "cumulative_person_detections": 237,
+        "events": [
+          {
+            "event_id": "f4c2fe92-c7ae-481e-9b6e-dc2235e65154:E000001",
+            "session_id": "f4c2fe92-c7ae-481e-9b6e-dc2235e65154",
+            "session_track_id": "f4c2fe92-c7ae-481e-9b6e-dc2235e65154:T0002",
+            "local_id": 2,
+            "timestamp_seconds": 0.5005,
+            "first_observed_seconds": 0.0,
+            "status": "check_hardhat",
+            "consecutive_observations": 13,
+            "scope": "temporally_confirmed_equipment_not_detected_human_review_not_proven_non_compliance"
+          }
+        ],
+        "review_event_count": 1
+      },
+      "exports": {
+        "annotated.mp4": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_1-detailed-tracking-true-repeat-1\\annotated.mp4",
+        "analysis.csv": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_1-detailed-tracking-true-repeat-1\\analysis.csv",
+        "analysis.json": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_1-detailed-tracking-true-repeat-1\\analysis.json"
+      }
+    },
+    {
+      "id": "video_2-detailed-tracking-true-repeat-1",
+      "status": "passed",
+      "source_id": "video_2",
+      "mode": "detailed",
+      "tracking_enabled": true,
+      "repetition": 1,
+      "model": {
+        "architecture": "YOLOv8s",
+        "parameters": 11136761,
+        "stem_channels": 32,
+        "architecture_verified_from": "loaded modules and parameter tensor shapes",
+        "mode": "detailed",
+        "checkpoint": "best_v3.pt",
+        "sha256": "cf6568100464b3ce7a212e6b3c1446805f65ed451b3083b2c920f82baa5146aa",
+        "size_bytes": 22521258,
+        "classes": {
+          "0": "Hardhat",
+          "1": "Person",
+          "2": "Safety Vest"
+        },
+        "input_size": 640,
+        "device": "cpu",
+        "threads": 4,
+        "torch": "2.9.1+cpu",
+        "ultralytics": "8.4.219",
+        "checkpoint_ultralytics": "8.4.219",
+        "load_ms": 293.3311000233516
+      },
+      "parameters": {
+        "confidence": 0.25,
+        "nms_iou": 0.45,
+        "every_n": 1,
+        "tracking": true
+      },
+      "frames_written": 150,
+      "frames_analyzed": 150,
+      "wall_seconds": 99.49677359999623,
+      "processing_fps": 1.5075865736414762,
+      "analyzed_frames_per_second": 1.5075865736414762,
+      "media": {
+        "frame_timing": "CFR_verified_from_decoded_presentation_timestamps",
+        "source_metadata_fps": 25.0,
+        "source_average_fps": 25.0,
+        "source_fps_measured_from_pts": 25.0,
+        "output_fps_measured_from_pts": 25.0,
+        "source_audio_streams": 0,
+        "output_audio_streams": 0,
+        "vfr_policy": "source_PTS_and_last_frame_duration_preserved_with_PyAV_libx264_then_stream_copy"
+      },
+      "durations": {
+        "source_video_seconds": 6.0,
+        "output_video_seconds": 6.0,
+        "duration_error_seconds": 0.0,
+        "source_container_seconds": 6.0,
+        "output_container_seconds": 6.0
+      },
+      "timing_metrics": {
+        "source_probe_seconds": 0.5556638999842107,
+        "opencv_decode_seconds": 0.1606598006328568,
+        "analysis_seconds_total": 92.38701320043765,
+        "tracking_seconds_total": 0.36554860044270754,
+        "tracked_annotation_seconds": 2.430682000122033,
+        "intermediate_write_seconds": 1.0473385994555429,
+        "final_encoding_seconds": 1.701417800039053,
+        "output_validation_seconds": 0.6808281999547035,
+        "publish_seconds": 0.005134999984875321,
+        "opencv_decode_throughput_fps": 933.6498577063668,
+        "network_inference_total_ms": 86874.59360098,
+        "network_inference_mean_ms": 579.1639573398667,
+        "network_inference_throughput_fps": 1.7266267821517371,
+        "detector_seconds_total": 89.7606701987097,
+        "encoding_seconds_total": 2.748756399494596,
+        "model_load_seconds_included": false,
+        "checkpoint_load_seconds": 0.2933311000233516,
+        "definitions": "decode throughput times OpenCV reads only; network FPS is reciprocal of summed forward time; wall processing FPS includes source probing, analysis, tracking, encoding, validation and publication"
+      },
+      "detection_totals": {
+        "person": 301,
+        "hardhat": 300,
+        "safety_vest": 300,
+        "scope": "sum_of_detections_in_analyzed_frames_not_distinct_objects"
+      },
+      "tracking": {
+        "enabled": true,
+        "scope": "observed_person_track_ids_not_real_unique_workers",
+        "equipment_scope": "cumulative_frame_detections_only_no_unique_equipment_count",
+        "observed_person_track_count": 2,
+        "observed_person_track_ids": [
+          "4a84423f-45f5-49be-ad39-007692846895:T0001",
+          "4a84423f-45f5-49be-ad39-007692846895:T0002"
+        ],
+        "cumulative_person_detections": 301,
+        "events": [],
+        "review_event_count": 0
+      },
+      "exports": {
+        "annotated.mp4": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_2-detailed-tracking-true-repeat-1\\annotated.mp4",
+        "analysis.csv": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_2-detailed-tracking-true-repeat-1\\analysis.csv",
+        "analysis.json": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_2-detailed-tracking-true-repeat-1\\analysis.json"
+      }
+    },
+    {
+      "id": "video_3-detailed-tracking-true-repeat-1",
+      "status": "passed",
+      "source_id": "video_3",
+      "mode": "detailed",
+      "tracking_enabled": true,
+      "repetition": 1,
+      "model": {
+        "architecture": "YOLOv8s",
+        "parameters": 11136761,
+        "stem_channels": 32,
+        "architecture_verified_from": "loaded modules and parameter tensor shapes",
+        "mode": "detailed",
+        "checkpoint": "best_v3.pt",
+        "sha256": "cf6568100464b3ce7a212e6b3c1446805f65ed451b3083b2c920f82baa5146aa",
+        "size_bytes": 22521258,
+        "classes": {
+          "0": "Hardhat",
+          "1": "Person",
+          "2": "Safety Vest"
+        },
+        "input_size": 640,
+        "device": "cpu",
+        "threads": 4,
+        "torch": "2.9.1+cpu",
+        "ultralytics": "8.4.219",
+        "checkpoint_ultralytics": "8.4.219",
+        "load_ms": 293.3311000233516
+      },
+      "parameters": {
+        "confidence": 0.25,
+        "nms_iou": 0.45,
+        "every_n": 1,
+        "tracking": true
+      },
+      "frames_written": 131,
+      "frames_analyzed": 131,
+      "wall_seconds": 82.72471850004513,
+      "processing_fps": 1.5835653765316655,
+      "analyzed_frames_per_second": 1.5835653765316655,
+      "media": {
+        "frame_timing": "CFR_verified_from_decoded_presentation_timestamps",
+        "source_metadata_fps": 25.0,
+        "source_average_fps": 25.0,
+        "source_fps_measured_from_pts": 25.0,
+        "output_fps_measured_from_pts": 25.0,
+        "source_audio_streams": 1,
+        "output_audio_streams": 1,
+        "vfr_policy": "source_PTS_and_last_frame_duration_preserved_with_PyAV_libx264_then_stream_copy"
+      },
+      "durations": {
+        "source_video_seconds": 5.24,
+        "output_video_seconds": 5.24,
+        "duration_error_seconds": 0.0,
+        "source_container_seconds": 5.24,
+        "output_container_seconds": 5.24
+      },
+      "timing_metrics": {
+        "source_probe_seconds": 1.1743479000870138,
+        "opencv_decode_seconds": 0.1500691002001986,
+        "analysis_seconds_total": 74.27783819963224,
+        "tracking_seconds_total": 0.3346720003755763,
+        "tracked_annotation_seconds": 1.7323128995485604,
+        "intermediate_write_seconds": 1.2225852995179594,
+        "final_encoding_seconds": 2.739037899998948,
+        "output_validation_seconds": 0.9258525000186637,
+        "publish_seconds": 0.006467799888923764,
+        "opencv_decode_throughput_fps": 872.9312018612786,
+        "network_inference_total_ms": 69737.6231008675,
+        "network_inference_mean_ms": 532.3482679455534,
+        "network_inference_throughput_fps": 1.878469528715131,
+        "detector_seconds_total": 72.42042030021548,
+        "encoding_seconds_total": 3.9616231995169073,
+        "model_load_seconds_included": false,
+        "checkpoint_load_seconds": 0.2933311000233516,
+        "definitions": "decode throughput times OpenCV reads only; network FPS is reciprocal of summed forward time; wall processing FPS includes source probing, analysis, tracking, encoding, validation and publication"
+      },
+      "detection_totals": {
+        "person": 217,
+        "hardhat": 4,
+        "safety_vest": 0,
+        "scope": "sum_of_detections_in_analyzed_frames_not_distinct_objects"
+      },
+      "tracking": {
+        "enabled": true,
+        "scope": "observed_person_track_ids_not_real_unique_workers",
+        "equipment_scope": "cumulative_frame_detections_only_no_unique_equipment_count",
+        "observed_person_track_count": 6,
+        "observed_person_track_ids": [
+          "627fa699-926d-42ce-9863-2fce78d8ca92:T0001",
+          "627fa699-926d-42ce-9863-2fce78d8ca92:T0002",
+          "627fa699-926d-42ce-9863-2fce78d8ca92:T0003",
+          "627fa699-926d-42ce-9863-2fce78d8ca92:T0004",
+          "627fa699-926d-42ce-9863-2fce78d8ca92:T0005",
+          "627fa699-926d-42ce-9863-2fce78d8ca92:T0006"
+        ],
+        "cumulative_person_detections": 217,
+        "events": [
+          {
+            "event_id": "627fa699-926d-42ce-9863-2fce78d8ca92:E000001",
+            "session_id": "627fa699-926d-42ce-9863-2fce78d8ca92",
+            "session_track_id": "627fa699-926d-42ce-9863-2fce78d8ca92:T0001",
+            "local_id": 1,
+            "timestamp_seconds": 0.52,
+            "first_observed_seconds": 0.0,
+            "status": "check_equipment",
+            "consecutive_observations": 14,
+            "scope": "temporally_confirmed_equipment_not_detected_human_review_not_proven_non_compliance"
+          },
+          {
+            "event_id": "627fa699-926d-42ce-9863-2fce78d8ca92:E000002",
+            "session_id": "627fa699-926d-42ce-9863-2fce78d8ca92",
+            "session_track_id": "627fa699-926d-42ce-9863-2fce78d8ca92:T0003",
+            "local_id": 3,
+            "timestamp_seconds": 2.08,
+            "first_observed_seconds": 1.56,
+            "status": "check_equipment",
+            "consecutive_observations": 14,
+            "scope": "temporally_confirmed_equipment_not_detected_human_review_not_proven_non_compliance"
+          }
+        ],
+        "review_event_count": 2
+      },
+      "exports": {
+        "annotated.mp4": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_3-detailed-tracking-true-repeat-1\\annotated.mp4",
+        "analysis.csv": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_3-detailed-tracking-true-repeat-1\\analysis.csv",
+        "analysis.json": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_3-detailed-tracking-true-repeat-1\\analysis.json"
+      }
+    },
+    {
+      "id": "video_1-fast-tracking-false-repeat-1",
+      "status": "passed",
+      "source_id": "video_1",
+      "mode": "fast",
+      "tracking_enabled": false,
+      "repetition": 1,
+      "model": {
+        "architecture": "YOLOv8n",
+        "parameters": 3138489,
+        "stem_channels": 16,
+        "architecture_verified_from": "loaded modules and parameter tensor shapes",
+        "mode": "fast",
+        "checkpoint": "best_v1.pt",
+        "sha256": "97983e18cfd032c94887b5ffe7886434229b09cfccc965e9a363c3441ade735c",
+        "size_bytes": 6476714,
+        "classes": {
+          "0": "Hardhat",
+          "1": "Person",
+          "2": "Safety Vest"
+        },
+        "input_size": 416,
+        "device": "cpu",
+        "threads": 4,
+        "torch": "2.9.1+cpu",
+        "ultralytics": "8.4.219",
+        "checkpoint_ultralytics": "8.4.219",
+        "load_ms": 214.16680002585053
+      },
+      "parameters": {
+        "confidence": 0.25,
+        "nms_iou": 0.45,
+        "every_n": 1
+      },
+      "frames_written": 144,
+      "frames_analyzed": 144,
+      "wall_seconds": 25.33336910000071,
+      "processing_fps": 5.684202501119205,
+      "analyzed_frames_per_second": 5.684202501119205,
+      "media": {
+        "frame_timing": "CFR_verified_from_decoded_presentation_timestamps",
+        "source_metadata_fps": 23.976023976023978,
+        "source_average_fps": 23.976023976023978,
+        "source_fps_measured_from_pts": 23.976023976023974,
+        "output_fps_measured_from_pts": 23.976,
+        "source_audio_streams": 1,
+        "output_audio_streams": 1,
+        "vfr_policy": "source_PTS_and_last_frame_duration_preserved_with_PyAV_libx264_then_stream_copy"
+      },
+      "durations": {
+        "source_video_seconds": 6.006,
+        "output_video_seconds": 6.0060060060060065,
+        "duration_error_seconds": 6.006006006309406e-06,
+        "source_container_seconds": 6.006,
+        "output_container_seconds": 6.006006
+      },
+      "timing_metrics": {
+        "source_probe_seconds": 0.7889338999520987,
+        "opencv_decode_seconds": 0.15952859993558377,
+        "analysis_seconds_total": 20.588954400853254,
+        "tracking_seconds_total": 0.0,
+        "tracked_annotation_seconds": 0.0,
+        "intermediate_write_seconds": 1.151021299068816,
+        "final_encoding_seconds": 1.6991332999896258,
+        "output_validation_seconds": 0.8308519999263808,
+        "publish_seconds": 0.006472299923188984,
+        "opencv_decode_throughput_fps": 902.6594607997934,
+        "network_inference_total_ms": 15985.060300095938,
+        "network_inference_mean_ms": 111.00736319511068,
+        "network_inference_throughput_fps": 9.008411435215903,
+        "detector_seconds_total": 18.08250060013961,
+        "encoding_seconds_total": 2.850154599058442,
+        "model_load_seconds_included": false,
+        "checkpoint_load_seconds": 0.21416680002585053,
+        "definitions": "decode throughput times OpenCV reads only; network FPS is reciprocal of summed forward time; wall processing FPS includes source probing, analysis, tracking, encoding, validation and publication"
+      },
+      "detection_totals": {
+        "person": 266,
+        "hardhat": 191,
+        "safety_vest": 270,
+        "scope": "sum_of_detections_in_analyzed_frames_not_distinct_objects"
+      },
+      "tracking": {
+        "enabled": false,
+        "scope": "observed_person_track_ids_not_real_unique_workers",
+        "equipment_scope": "cumulative_frame_detections_only_no_unique_equipment_count"
+      },
+      "exports": {
+        "annotated.mp4": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_1-fast-tracking-false-repeat-1\\annotated.mp4",
+        "analysis.csv": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_1-fast-tracking-false-repeat-1\\analysis.csv",
+        "analysis.json": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_1-fast-tracking-false-repeat-1\\analysis.json"
+      }
+    },
+    {
+      "id": "video_2-fast-tracking-false-repeat-1",
+      "status": "passed",
+      "source_id": "video_2",
+      "mode": "fast",
+      "tracking_enabled": false,
+      "repetition": 1,
+      "model": {
+        "architecture": "YOLOv8n",
+        "parameters": 3138489,
+        "stem_channels": 16,
+        "architecture_verified_from": "loaded modules and parameter tensor shapes",
+        "mode": "fast",
+        "checkpoint": "best_v1.pt",
+        "sha256": "97983e18cfd032c94887b5ffe7886434229b09cfccc965e9a363c3441ade735c",
+        "size_bytes": 6476714,
+        "classes": {
+          "0": "Hardhat",
+          "1": "Person",
+          "2": "Safety Vest"
+        },
+        "input_size": 416,
+        "device": "cpu",
+        "threads": 4,
+        "torch": "2.9.1+cpu",
+        "ultralytics": "8.4.219",
+        "checkpoint_ultralytics": "8.4.219",
+        "load_ms": 214.16680002585053
+      },
+      "parameters": {
+        "confidence": 0.25,
+        "nms_iou": 0.45,
+        "every_n": 1
+      },
+      "frames_written": 150,
+      "frames_analyzed": 150,
+      "wall_seconds": 22.411937099997886,
+      "processing_fps": 6.692861903490447,
+      "analyzed_frames_per_second": 6.692861903490447,
+      "media": {
+        "frame_timing": "CFR_verified_from_decoded_presentation_timestamps",
+        "source_metadata_fps": 25.0,
+        "source_average_fps": 25.0,
+        "source_fps_measured_from_pts": 25.0,
+        "output_fps_measured_from_pts": 25.0,
+        "source_audio_streams": 0,
+        "output_audio_streams": 0,
+        "vfr_policy": "source_PTS_and_last_frame_duration_preserved_with_PyAV_libx264_then_stream_copy"
+      },
+      "durations": {
+        "source_video_seconds": 6.0,
+        "output_video_seconds": 6.0,
+        "duration_error_seconds": 0.0,
+        "source_container_seconds": 6.0,
+        "output_container_seconds": 6.0
+      },
+      "timing_metrics": {
+        "source_probe_seconds": 0.6615603000391275,
+        "opencv_decode_seconds": 0.14844599971547723,
+        "analysis_seconds_total": 18.142422600649297,
+        "tracking_seconds_total": 0.0,
+        "tracked_annotation_seconds": 0.0,
+        "intermediate_write_seconds": 1.090018400340341,
+        "final_encoding_seconds": 1.6090010000625625,
+        "output_validation_seconds": 0.6388063000049442,
+        "publish_seconds": 0.009324199985712767,
+        "opencv_decode_throughput_fps": 1010.4684551116318,
+        "network_inference_total_ms": 13238.97009913344,
+        "network_inference_mean_ms": 88.2598006608896,
+        "network_inference_throughput_fps": 11.33018647801148,
+        "detector_seconds_total": 15.03424439986702,
+        "encoding_seconds_total": 2.6990194004029036,
+        "model_load_seconds_included": false,
+        "checkpoint_load_seconds": 0.21416680002585053,
+        "definitions": "decode throughput times OpenCV reads only; network FPS is reciprocal of summed forward time; wall processing FPS includes source probing, analysis, tracking, encoding, validation and publication"
+      },
+      "detection_totals": {
+        "person": 393,
+        "hardhat": 294,
+        "safety_vest": 310,
+        "scope": "sum_of_detections_in_analyzed_frames_not_distinct_objects"
+      },
+      "tracking": {
+        "enabled": false,
+        "scope": "observed_person_track_ids_not_real_unique_workers",
+        "equipment_scope": "cumulative_frame_detections_only_no_unique_equipment_count"
+      },
+      "exports": {
+        "annotated.mp4": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_2-fast-tracking-false-repeat-1\\annotated.mp4",
+        "analysis.csv": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_2-fast-tracking-false-repeat-1\\analysis.csv",
+        "analysis.json": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_2-fast-tracking-false-repeat-1\\analysis.json"
+      }
+    },
+    {
+      "id": "video_3-fast-tracking-false-repeat-1",
+      "status": "passed",
+      "source_id": "video_3",
+      "mode": "fast",
+      "tracking_enabled": false,
+      "repetition": 1,
+      "model": {
+        "architecture": "YOLOv8n",
+        "parameters": 3138489,
+        "stem_channels": 16,
+        "architecture_verified_from": "loaded modules and parameter tensor shapes",
+        "mode": "fast",
+        "checkpoint": "best_v1.pt",
+        "sha256": "97983e18cfd032c94887b5ffe7886434229b09cfccc965e9a363c3441ade735c",
+        "size_bytes": 6476714,
+        "classes": {
+          "0": "Hardhat",
+          "1": "Person",
+          "2": "Safety Vest"
+        },
+        "input_size": 416,
+        "device": "cpu",
+        "threads": 4,
+        "torch": "2.9.1+cpu",
+        "ultralytics": "8.4.219",
+        "checkpoint_ultralytics": "8.4.219",
+        "load_ms": 214.16680002585053
+      },
+      "parameters": {
+        "confidence": 0.25,
+        "nms_iou": 0.45,
+        "every_n": 1
+      },
+      "frames_written": 131,
+      "frames_analyzed": 131,
+      "wall_seconds": 19.795548500027508,
+      "processing_fps": 6.617649417484843,
+      "analyzed_frames_per_second": 6.617649417484843,
+      "media": {
+        "frame_timing": "CFR_verified_from_decoded_presentation_timestamps",
+        "source_metadata_fps": 25.0,
+        "source_average_fps": 25.0,
+        "source_fps_measured_from_pts": 25.0,
+        "output_fps_measured_from_pts": 25.0,
+        "source_audio_streams": 1,
+        "output_audio_streams": 1,
+        "vfr_policy": "source_PTS_and_last_frame_duration_preserved_with_PyAV_libx264_then_stream_copy"
+      },
+      "durations": {
+        "source_video_seconds": 5.24,
+        "output_video_seconds": 5.24,
+        "duration_error_seconds": 0.0,
+        "source_container_seconds": 5.24,
+        "output_container_seconds": 5.24
+      },
+      "timing_metrics": {
+        "source_probe_seconds": 1.055444100056775,
+        "opencv_decode_seconds": 0.1495620998321101,
+        "analysis_seconds_total": 14.44238629960455,
+        "tracking_seconds_total": 0.0,
+        "tracked_annotation_seconds": 0.0,
+        "intermediate_write_seconds": 1.3266559995245188,
+        "final_encoding_seconds": 1.7719593000365421,
+        "output_validation_seconds": 0.9188450999790803,
+        "publish_seconds": 0.008930200012400746,
+        "opencv_decode_throughput_fps": 875.8903502093989,
+        "network_inference_total_ms": 10975.356400129385,
+        "network_inference_mean_ms": 83.78134656587316,
+        "network_inference_throughput_fps": 11.935831076834615,
+        "detector_seconds_total": 12.547206700546667,
+        "encoding_seconds_total": 3.098615299561061,
+        "model_load_seconds_included": false,
+        "checkpoint_load_seconds": 0.21416680002585053,
+        "definitions": "decode throughput times OpenCV reads only; network FPS is reciprocal of summed forward time; wall processing FPS includes source probing, analysis, tracking, encoding, validation and publication"
+      },
+      "detection_totals": {
+        "person": 238,
+        "hardhat": 10,
+        "safety_vest": 0,
+        "scope": "sum_of_detections_in_analyzed_frames_not_distinct_objects"
+      },
+      "tracking": {
+        "enabled": false,
+        "scope": "observed_person_track_ids_not_real_unique_workers",
+        "equipment_scope": "cumulative_frame_detections_only_no_unique_equipment_count"
+      },
+      "exports": {
+        "annotated.mp4": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_3-fast-tracking-false-repeat-1\\annotated.mp4",
+        "analysis.csv": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_3-fast-tracking-false-repeat-1\\analysis.csv",
+        "analysis.json": "D:\\SafeVision-AI\\outputs\\streaming\\real-benchmark\\video_3-fast-tracking-false-repeat-1\\analysis.json"
+      }
+    }
+  ],
+  "limitations": "No ground-truth identities, object labels or review-event labels were supplied. Observed track IDs are fragments, not verified unique people. Repeated detections and distinct observed tracks are different counts. Tracking also changes the candidate confidence pool; tracking-on/off differences are an end-to-end pipeline comparison, not isolated ByteTrack CPU cost. Loading/warm-up is separate; actual processing FPS includes decoding, probing, annotation, encoding, output validation and publication. Video codecs and media timestamps are validated locally."
+}

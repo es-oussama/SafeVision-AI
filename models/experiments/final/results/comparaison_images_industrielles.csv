@@ -1,0 +1,7 @@
+Image,Modele,Hardhat,Person,Safety Vest,Inference_ms
+inspection.png,V1 - YOLOv8n 416,2,2,1,139.5486040000833
+inspection.png,V2 - YOLOv8n 640,2,2,1,176.86464400003388
+inspection.png,V3 - YOLOv8s 640,2,3,1,473.9237740000135
+video.png,V1 - YOLOv8n 416,2,4,2,59.701857999698404
+video.png,V2 - YOLOv8n 640,2,2,2,88.79192200038233
+video.png,V3 - YOLOv8s 640,2,2,2,239.91997400025866

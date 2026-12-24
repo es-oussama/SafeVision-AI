@@ -1,0 +1,11 @@
+# Travail Google Colab
+
+La clôture V4 du 20 décembre 2026 livre le [notebook historique V1–V3 assaini](../outputs/final-audit-20261220/notebooks/SafeVision_V1_V2_V3_HISTORICAL_SANITIZED.ipynb) et le [notebook expérimental utilisé pour V4](../outputs/final-audit-20261220/notebooks/SafeVision_V4_EXPERIMENTAL_YOLOv8s_640.ipynb). Le run V4 achevé dans Colab contient 50 epochs sur Tesla T4. Les historiques authentiques des quatre modèles sont conservés et présentés dans le rapport technique.
+
+La copie historique conserve ses cellules, avec sorties et compteurs d’exécution retirés. Une clé Roboflow intégrée a été remplacée par une saisie interactive. L’original externe sur D: reste intact. Ces notebooks sont livrés pour la traçabilité de travaux déjà réalisés. Les fichiers préparatoires décrits ci-dessous restent des archives des étapes précédentes.
+
+Le [notebook de préparation V4](SafeVision_V4_Preparation_Colab.ipynb) est désormais fourni. Il n'a pas été exécuté dans Colab et ses cellules d'installation, entraînement, reprise et test final sont désactivées par défaut. Son chemin désactivé a été vérifié localement sans importer Torch ni charger de poids. Le [plan V4](../docs/V4_PREPARATION_AND_COLAB_PLAN_2026-12-13.md) décrit les annotations humaines, le nettoyage, le découpage par source et les conditions avant un éventuel entraînement.
+
+Le notebook historique et `PPE-Dataset.zip` ont été retrouvés sur D:, hors du workspace, lors de l'audit du13décembre2026 ; voir [l'audit](../docs/V4_DATASET_AUDIT.md). L'archive retrouvée est déjà filtrée en trois classes, avec des images préparées ; elle ne prouve pas la disponibilité de tous les originaux avant transformation. Le notebook historique complet n'est pas copié dans ce dossier. Les configurations, courbes et historiques des trois entraînements existants restent dans `models/experiments/final/results/`. Le dossier technique `docs/TECHNICAL_REPORT.md` explique ces artefacts, sans prétendre qu'un entraînement a été exécuté ici.
+
+L'application ne crée ni n'exécute de notebook d'entraînement. Retirer les clés API, tokens Roboflow et sorties confidentielles des anciens notebooks avant partage. Le nouveau notebook préparatoire ne contient aucune sortie exécutée ni credential. Les notebooks restent ignorés par Git par défaut ; le fichier livré existe localement.

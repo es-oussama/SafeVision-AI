@@ -1,0 +1,14 @@
+{
+  "created_for": "SafeVision AI V3",
+  "tool": "built-in image_gen.imagegen",
+  "date": "2026-11-27",
+  "provenance": "Original AI-generated illustrations requested for this project. Fictional people and environments. No photograph of a real inspection, camera feed or model result is implied.",
+  "runtime_files": ["inspection.webp", "video.webp", "monitoring.webp"],
+  "original_files": ["inspection.png", "video.png", "monitoring.png"],
+  "optimization": "Local WebP encoding at original 1536x1024 dimensions, quality 86; no creative edits.",
+  "prompts": {
+    "inspection": "Use case: photorealistic-natural. Asset type: industrial safety software hero photograph, landscape 1536x1024. A candid professional photograph inside a modern industrial fabrication workshop, two adult maintenance technicians wearing yellow hardhats and orange reflective safety vests, one worker in medium foreground at right examining a machine and another further back, steel structure, organized workstations, daylight entering high factory windows, realistic material textures, restrained navy and neutral steel palette with the orange PPE as a natural accent. The people are fictional. Strong photographic depth, clear torso and head, honest industrial photography rather than cinematic sci-fi. No words, no logos, no watermarks, no bounding boxes, no computer UI. The photo will be used as an explicitly labeled generated illustration, not evidence of an actual inspection.",
+    "video": "Use case: photorealistic-natural. Asset type: landscape industrial safety software mode-card photograph. Wide view down a modern manufacturing hall, steel assembly stations and two fictional adult engineers wearing blue hardhats and yellow high visibility vests walking along the marked pedestrian lane, natural balanced factory daylight, crisp professional editorial photograph, slate steel and navy tones, realistic safe industrial work. Landscape 1536x1024. No text, logos, watermarks, computer UI, bounding boxes or status indicators. This is an explicitly identified AI generated product illustration.",
+    "monitoring": "Use case: photorealistic-natural. Asset type: landscape photograph for industrial visual inspection software. Elevated fixed-camera viewpoint across a clean industrial logistics floor, orderly racks and a marked pedestrian lane with two fictional adult workers in orange reflective vests and white hardhats, realistic warehouse lighting, architectural lines, crisp details, neutral steel and restrained blue palette. Landscape 1536x1024. No timestamps, labels, words, logos, watermark, bounding boxes, interface or LIVE indicators. This will be labeled as a generated illustration, never presented as an active camera feed."
+  }
+}

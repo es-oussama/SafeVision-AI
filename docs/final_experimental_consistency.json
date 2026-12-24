@@ -1,0 +1,172 @@
+{
+  "source": "models/experiments/final/results/comparaison_V1_V2_V3.csv",
+  "comparison_with_user_table": "all values agree at two decimal places",
+  "validation": {
+    "V1": {
+      "Precision (%)": {
+        "source": 95.3534157109804,
+        "display": 95.35,
+        "user": 95.35,
+        "matches": true
+      },
+      "Recall (%)": {
+        "source": 70.84361373549974,
+        "display": 70.84,
+        "user": 70.84,
+        "matches": true
+      },
+      "mAP50 (%)": {
+        "source": 79.91639424958689,
+        "display": 79.92,
+        "user": 79.92,
+        "matches": true
+      },
+      "mAP50-95 (%)": {
+        "source": 47.87884968707018,
+        "display": 47.88,
+        "user": 47.88,
+        "matches": true
+      },
+      "CPU Colab (ms)": {
+        "source": 96.53466837718888,
+        "display": 96.53,
+        "user": 96.53,
+        "matches": true
+      },
+      "Inference FPS Colab": {
+        "source": 10.358972758809411,
+        "display": 10.36,
+        "user": 10.36,
+        "matches": true
+      },
+      "Size (MB)": {
+        "source": 6.476714,
+        "display": 6.48,
+        "user": 6.48,
+        "matches": true
+      }
+    },
+    "V2": {
+      "Precision (%)": {
+        "source": 89.6625904796915,
+        "display": 89.66,
+        "user": 89.66,
+        "matches": true
+      },
+      "Recall (%)": {
+        "source": 78.00123260602128,
+        "display": 78.0,
+        "user": 78.0,
+        "matches": true
+      },
+      "mAP50 (%)": {
+        "source": 83.84899225120205,
+        "display": 83.85,
+        "user": 83.85,
+        "matches": true
+      },
+      "mAP50-95 (%)": {
+        "source": 48.96792876326328,
+        "display": 48.97,
+        "user": 48.97,
+        "matches": true
+      },
+      "CPU Colab (ms)": {
+        "source": 152.3639671315897,
+        "display": 152.36,
+        "user": 152.36,
+        "matches": true
+      },
+      "Inference FPS Colab": {
+        "source": 6.563231575194851,
+        "display": 6.56,
+        "user": 6.56,
+        "matches": true
+      },
+      "Size (MB)": {
+        "source": 6.507626,
+        "display": 6.51,
+        "user": 6.51,
+        "matches": true
+      }
+    },
+    "V3": {
+      "Precision (%)": {
+        "source": 87.86848532614208,
+        "display": 87.87,
+        "user": 87.87,
+        "matches": true
+      },
+      "Recall (%)": {
+        "source": 76.64445990197282,
+        "display": 76.64,
+        "user": 76.64,
+        "matches": true
+      },
+      "mAP50 (%)": {
+        "source": 84.1530210185566,
+        "display": 84.15,
+        "user": 84.15,
+        "matches": true
+      },
+      "mAP50-95 (%)": {
+        "source": 53.71925000309504,
+        "display": 53.72,
+        "user": 53.72,
+        "matches": true
+      },
+      "CPU Colab (ms)": {
+        "source": 396.9440499035037,
+        "display": 396.94,
+        "user": 396.94,
+        "matches": true
+      },
+      "Inference FPS Colab": {
+        "source": 2.51924673072464,
+        "display": 2.52,
+        "user": 2.52,
+        "matches": true
+      },
+      "Size (MB)": {
+        "source": 22.521258,
+        "display": 22.52,
+        "user": 22.52,
+        "matches": true
+      }
+    }
+  },
+  "final_test_v2": {
+    "Precision (%)": {
+      "source": 91.86098365053024,
+      "display": 91.86,
+      "user": 91.86,
+      "matches": true
+    },
+    "Recall (%)": {
+      "source": 77.83173738515741,
+      "display": 77.83,
+      "user": 77.83,
+      "matches": true
+    },
+    "mAP50 (%)": {
+      "source": 86.31950618449679,
+      "display": 86.32,
+      "user": 86.32,
+      "matches": true
+    },
+    "mAP50-95 (%)": {
+      "source": 51.8167106678988,
+      "display": 51.82,
+      "user": 51.82,
+      "matches": true
+    },
+    "CPU Colab (ms)": {
+      "source": 164.9290917439541,
+      "display": 164.93,
+      "user": 164.93,
+      "matches": true
+    }
+  },
+  "older_cpu_comparison": "comparaison_V1_V2.csv has separate CPU run timings; preserved without replacing the three-model table",
+  "raw_source_preserved": true
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "verified_at_utc": "2026-12-10T20:39:14.472886+00:00",
+  "status": "passed",
+  "training_performed": false,
+  "weights": {
+    "fast": {
+      "path": "D:\\SafeVision-AI\\models\\best_v1.pt",
+      "sha256": "97983e18cfd032c94887b5ffe7886434229b09cfccc965e9a363c3441ade735c",
+      "unchanged": true
+    },
+    "balanced": {
+      "path": "D:\\SafeVision-AI\\models\\best_v2.pt",
+      "sha256": "a2be9dc1802016ba356589570fac89963a0cec60dcbc003f1160f878b6c540bc",
+      "unchanged": true
+    },
+    "detailed": {
+      "path": "D:\\SafeVision-AI\\models\\best_v3.pt",
+      "sha256": "cf6568100464b3ce7a212e6b3c1446805f65ed451b3083b2c920f82baa5146aa",
+      "unchanged": true
+    }
+  },
+  "legacy_and_backup_equal_v1": true,
+  "source_sha256": "e51c9e7e95bed0fe10e3488199d6fcafac6d344d6d0d3a073fcbe4d878ec2975",
+  "production_backend_matches_measured_manifest": true,
+  "primary": {
+    "completed_jobs": 15,
+    "frames_verified": 4380,
+    "actual_threads": 4,
+    "warmups_verified": 30,
+    "artifact_hashes_verified": 30,
+    "output_frames_each": 292,
+    "output_duration_seconds_each": 11.68,
+    "audio_source_present": false
+  },
+  "tracking": {
+    "completed_jobs": 3,
+    "frames_verified": 876,
+    "actual_threads": 4,
+    "warmups_verified": 6,
+    "artifact_hashes_verified": 15,
+    "output_frames_each": 292,
+    "output_duration_seconds_each": 11.68,
+    "audio_source_present": false
+  },
+  "diagnostics": [
+    {
+      "confidence_label": "c10",
+      "identical_pairs": 36,
+      "manifest_sha256": "2aefd3cba0d2540dc057ef3ecc38fed2679e65b02dd33a553b32f513173cc907"
+    },
+    {
+      "confidence_label": "c25",
+      "identical_pairs": 36,
+      "manifest_sha256": "6cf608f9f12cb37d9097010f13a289c953779ce1a25cfb3811610545338131fd"
+    },
+    {
+      "confidence_label": "c35",
+      "identical_pairs": 36,
+      "manifest_sha256": "24fa6228136ec167be42d14bb8ea7324331c3eb8544bf03f69bcb5d79f232bfe"
+    }
+  ],
+  "diagnostic_pairs_total": 108,
+  "tests": {
+    "passed": 168,
+    "seconds": 32.16,
+    "log_sha256": "cbc0110e1cb81129d3364aaa261cf9ff8c0d4405308b315587706be10933c640",
+    "log": "outputs\\confidence-20261210\\tests-final-r2.txt"
+  },
+  "browser": {
+    "path": "outputs\\confidence-20261210\\browser-acceptance-r5\\acceptance.json",
+    "sha256": "e920933a0466e8a06f4d90590d5dae2f2799714b0a30d2e61961149b505be61c",
+    "status": "passed",
+    "physical_camera_verified": false,
+    "fake_camera_process_proof_sha256": "3962b363cd986e8beb41ec6bd3180823e36d8159aa20912542e69cb831941a30"
+  },
+  "pip_check": "No broken requirements found. Observed by root after final Python suite.",
+  "local_document_links_verified": 33,
+  "physical_manual_checks_completed": false,
+  "health": {
+    "/": 200,
+    "/_stcore/health": 200
+  },
+  "limitations": [
+    "unannotated single short stock clip; no accuracy/recall estimated",
+    "raw timing pauses retained; cause unknown; user does not know whether sleep occurred",
+    "emulated WebRTC camera is not a physical camera validation",
+    "track fragments are not verified unique workers"
+  ]
+}

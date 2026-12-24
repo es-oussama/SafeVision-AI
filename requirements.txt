@@ -1,0 +1,19 @@
+# Install CPU wheels first with scripts/setup.ps1 (see README).
+torch==2.9.1
+torchvision==0.24.1
+ultralytics==8.4.219
+streamlit>=1.50,<2
+opencv-python>=4.11,<5
+numpy>=2.0,<3
+Pillow>=11,<13
+pandas>=2.2,<3
+plotly>=6,<7
+scipy>=1.13,<2
+lap==0.5.12
+reportlab>=4.4,<5
+streamlit-webrtc>=0.63,<0.70
+av>=14,<17
+imageio-ffmpeg>=0.6,<0.7
+pytest>=8.3,<10
+tzdata>=2025.2
+psutil>=7,<8

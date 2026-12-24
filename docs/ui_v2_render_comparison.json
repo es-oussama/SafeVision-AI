@@ -1,0 +1,23 @@
+{
+  "measured_at": "2026-11-26T23:40:19.601129+00:00",
+  "scope": "annotation_only_same_detections_alternating_order",
+  "runs_per_renderer": 40,
+  "warmup_per_renderer": 4,
+  "model_sha256": "97983e18cfd032c94887b5ffe7886434229b09cfccc965e9a363c3441ade735c",
+  "input_sha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63",
+  "baseline_renderer_sha256": "8d7a9dd1a9a4958c55d5c7120a869b491a37cdfb9aa5418e8453721b9b587e4f",
+  "v2_renderer_sha256": "a560a6445ec9dbe2fd6d74623b88e7ef4e8a921ff46c585c9cb8323f5e9188bd",
+  "detections": 2,
+  "people": 2,
+  "v1_annotation": {
+    "mean_ms": 34.538057498139096,
+    "median_ms": 34.13729998283088,
+    "p95_ms": 39.85776501649525
+  },
+  "v2_annotation": {
+    "mean_ms": 32.461147502908716,
+    "median_ms": 32.55575000366662,
+    "p95_ms": 36.8303700175602
+  },
+  "notes": "Isolates Pillow annotation overhead; no accuracy claim or browser rendering measurement. The detector and association code are unchanged. Full-pipeline CPU timings are measured separately."
+}

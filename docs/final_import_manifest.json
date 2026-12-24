@@ -1,0 +1,222 @@
+{
+  "imported_at_utc": "2026-12-03T19:27:27.178994+00:00",
+  "archive": {
+    "path": "D:\\ETUDES\\EMSI\\3 EME ANNEE IIR\\vision ordinateur\\SafeVision_Final.zip",
+    "size_bytes": 34562662,
+    "sha256": "3db11fdefbdfb0c7361121f7e7ce4e13e4e1b08a6d0283c3f32874d23f2dcd9a",
+    "crc_validation": "all entries passed"
+  },
+  "source_preservation": "Every extracted archive payload is byte-identical; derived artifacts are stored separately.",
+  "original_model": {
+    "path": "models/best.pt",
+    "backup": "models/backups/best-before-final-import.pt",
+    "sha256": "97983e18cfd032c94887b5ffe7886434229b09cfccc965e9a363c3441ade735c",
+    "size_bytes": 6476714,
+    "unchanged": true
+  },
+  "files": [
+    {
+      "archive_path": "results/resultats_finaux_test_V2.csv",
+      "path": "models/experiments/final/results/resultats_finaux_test_V2.csv",
+      "size_bytes": 166,
+      "crc32": "94fbdfea",
+      "sha256": "6666b79f549250c7eccd17472b775dbe380fd4d60dd95c2a5d7809de8fc1c277"
+    },
+    {
+      "archive_path": "results/comparaison_images_industrielles.csv",
+      "path": "models/experiments/final/results/comparaison_images_industrielles.csv",
+      "size_bytes": 377,
+      "crc32": "7b4c8ff1",
+      "sha256": "2cc4e64417660dd1631ceaa3ee2f545857937bf86681be7861bd233c94589513"
+    },
+    {
+      "archive_path": "results/comparaison_V1_V2_V3.csv",
+      "path": "models/experiments/final/results/comparaison_V1_V2_V3.csv",
+      "size_bytes": 485,
+      "crc32": "1082da74",
+      "sha256": "73597be6ae1fd1504991812aee1f9a1f0e68f1a3872f171ddce7bbf09b796567"
+    },
+    {
+      "archive_path": "results/comparaison_V1_V2.csv",
+      "path": "models/experiments/final/results/comparaison_V1_V2.csv",
+      "size_bytes": 279,
+      "crc32": "7ffb44fb",
+      "sha256": "90eda1e91c0a55a32ca9087627a3689e5857ab5ac8ea3517e50dc10bafa7d65f"
+    },
+    {
+      "archive_path": "results/comparaison_par_classe.csv",
+      "path": "models/experiments/final/results/comparaison_par_classe.csv",
+      "size_bytes": 946,
+      "crc32": "21a7a9fd",
+      "sha256": "13cee8bdba7b76a13ef7bfd10875e347084d5075284b70472e967741817df421"
+    },
+    {
+      "archive_path": "results/V3/args.yaml",
+      "path": "models/experiments/final/results/V3/args.yaml",
+      "size_bytes": 1750,
+      "crc32": "19568fa5",
+      "sha256": "875f6729598e81cf2a47f772523dda1d365f3987da7c436e10b9a08f03c3b447"
+    },
+    {
+      "archive_path": "results/V3/results.png",
+      "path": "models/experiments/final/results/V3/results.png",
+      "size_bytes": 289866,
+      "crc32": "8ed9f9e7",
+      "sha256": "92ab5182b4f0503fee5c9aa3b643e8fda6cc27a2917586a9c5d42e70337181d1"
+    },
+    {
+      "archive_path": "results/V3/results.csv",
+      "path": "models/experiments/final/results/V3/results.csv",
+      "size_bytes": 6144,
+      "crc32": "1db5c8ba",
+      "sha256": "29166061907806b4ed98574f5b9b04e6d255223ec5058e8c8d550037d882f50b"
+    },
+    {
+      "archive_path": "results/V2/args.yaml",
+      "path": "models/experiments/final/results/V2/args.yaml",
+      "size_bytes": 1750,
+      "crc32": "c6b1c801",
+      "sha256": "e833124b313faf35f49633b778f1c965048906466cb4d21952a0075b3f2a40cf"
+    },
+    {
+      "archive_path": "results/V2/results.png",
+      "path": "models/experiments/final/results/V2/results.png",
+      "size_bytes": 306305,
+      "crc32": "2d08c013",
+      "sha256": "b07c5d8e55e82965cf9bb6078afa4f23327bcd60249d8238975adca45883c4b2"
+    },
+    {
+      "archive_path": "results/V2/results.csv",
+      "path": "models/experiments/final/results/V2/results.csv",
+      "size_bytes": 6129,
+      "crc32": "87272ce9",
+      "sha256": "687dbe3314a94303dcae3d0207a575249c9c973f30a626245eb28d21debf5710"
+    },
+    {
+      "archive_path": "results/Final_Test_V2/confusion_matrix.png",
+      "path": "models/experiments/final/results/Final_Test_V2/confusion_matrix.png",
+      "size_bytes": 140550,
+      "crc32": "6ce12818",
+      "sha256": "b74b894e32297134480a6a10e8b4007e225741cb5febc3192fd665d158cca883"
+    },
+    {
+      "archive_path": "results/Final_Test_V2/val_batch0_pred.jpg",
+      "path": "models/experiments/final/results/Final_Test_V2/val_batch0_pred.jpg",
+      "size_bytes": 73799,
+      "crc32": "5682beb8",
+      "sha256": "672bbe71eb96b3378665bce1a8beb7b793777b704b59d62f208c3d5e7a8cc297"
+    },
+    {
+      "archive_path": "results/Final_Test_V2/val_batch1_labels.jpg",
+      "path": "models/experiments/final/results/Final_Test_V2/val_batch1_labels.jpg",
+      "size_bytes": 75434,
+      "crc32": "e0315b28",
+      "sha256": "99065ebe571bb6aa2eee73e0e32f304bb65401ddc331fea757e81dcd611a21b4"
+    },
+    {
+      "archive_path": "results/Final_Test_V2/BoxPR_curve.png",
+      "path": "models/experiments/final/results/Final_Test_V2/BoxPR_curve.png",
+      "size_bytes": 126031,
+      "crc32": "0b9993fc",
+      "sha256": "8be0e8b242e3d34868a7fa0ba96b467fb57f75407a1831e5ef5d0a4448c97121"
+    },
+    {
+      "archive_path": "results/Final_Test_V2/val_batch2_labels.jpg",
+      "path": "models/experiments/final/results/Final_Test_V2/val_batch2_labels.jpg",
+      "size_bytes": 85814,
+      "crc32": "f601b914",
+      "sha256": "e86139774b054cf4d64eda903e25e93912fa297d7fff39a510bfae956c7e2dfb"
+    },
+    {
+      "archive_path": "results/Final_Test_V2/BoxR_curve.png",
+      "path": "models/experiments/final/results/Final_Test_V2/BoxR_curve.png",
+      "size_bytes": 158674,
+      "crc32": "460b7e44",
+      "sha256": "8a0282e67c7a82f3687b235e15f4af99862f2b6fbd1ada5f6e6d8c73eb86adb6"
+    },
+    {
+      "archive_path": "results/Final_Test_V2/val_batch2_pred.jpg",
+      "path": "models/experiments/final/results/Final_Test_V2/val_batch2_pred.jpg",
+      "size_bytes": 87353,
+      "crc32": "bff80800",
+      "sha256": "2c4ffbcee54be143de44124f2a6f19c452b8e8cfb79f9220c2889dfb1a79e505"
+    },
+    {
+      "archive_path": "results/Final_Test_V2/val_batch0_labels.jpg",
+      "path": "models/experiments/final/results/Final_Test_V2/val_batch0_labels.jpg",
+      "size_bytes": 73324,
+      "crc32": "eb33d315",
+      "sha256": "a4c22c2af71de1bb39b46e92791b9d40692e06040053477c173f4906909fd132"
+    },
+    {
+      "archive_path": "results/Final_Test_V2/val_batch1_pred.jpg",
+      "path": "models/experiments/final/results/Final_Test_V2/val_batch1_pred.jpg",
+      "size_bytes": 76227,
+      "crc32": "96b50df1",
+      "sha256": "43b1533f7ecac4ec5d6e80930b7c40a4a7179d0d8759963cb68ab1ef9f75affe"
+    },
+    {
+      "archive_path": "results/Final_Test_V2/BoxF1_curve.png",
+      "path": "models/experiments/final/results/Final_Test_V2/BoxF1_curve.png",
+      "size_bytes": 181986,
+      "crc32": "d61eb02c",
+      "sha256": "1f4cda408b1ffab886eb9ef0d809559ede99583fdb053f9a793f057e7f2e389d"
+    },
+    {
+      "archive_path": "results/Final_Test_V2/confusion_matrix_normalized.png",
+      "path": "models/experiments/final/results/Final_Test_V2/confusion_matrix_normalized.png",
+      "size_bytes": 148406,
+      "crc32": "ebab10c9",
+      "sha256": "b3647298462e222bc29ba70e5db1f081af885fb4f0dcb1e30091040c71b83e93"
+    },
+    {
+      "archive_path": "results/Final_Test_V2/BoxP_curve.png",
+      "path": "models/experiments/final/results/Final_Test_V2/BoxP_curve.png",
+      "size_bytes": 149133,
+      "crc32": "0409bae8",
+      "sha256": "30e080e97d73fe29203277743b924fd6e6f317cfb983e612b3b969959f1490d1"
+    },
+    {
+      "archive_path": "results/V1/args.yaml",
+      "path": "models/experiments/final/results/V1/args.yaml",
+      "size_bytes": 1736,
+      "crc32": "32af69e8",
+      "sha256": "f0007da5ccf72633c8b56ead8a712b03c6aa4999562b441496484b60d6c2ec9c"
+    },
+    {
+      "archive_path": "results/V1/results.png",
+      "path": "models/experiments/final/results/V1/results.png",
+      "size_bytes": 281085,
+      "crc32": "33cae63c",
+      "sha256": "8c16125a66e4df6def93ba3fc4de361e1f72b420051515329ef21f52953f001a"
+    },
+    {
+      "archive_path": "results/V1/results.csv",
+      "path": "models/experiments/final/results/V1/results.csv",
+      "size_bytes": 6148,
+      "crc32": "c58a8d9f",
+      "sha256": "6a680ad569581c0b9760d14dc72e4afeae9605567d888dc882f76c4a4693e40c"
+    },
+    {
+      "archive_path": "models/best_v2.pt",
+      "path": "models/best_v2.pt",
+      "size_bytes": 6507626,
+      "crc32": "a562fd9d",
+      "sha256": "a2be9dc1802016ba356589570fac89963a0cec60dcbc003f1160f878b6c540bc"
+    },
+    {
+      "archive_path": "models/best_v3.pt",
+      "path": "models/best_v3.pt",
+      "size_bytes": 22521258,
+      "crc32": "7eb61012",
+      "sha256": "cf6568100464b3ce7a212e6b3c1446805f65ed451b3083b2c920f82baa5146aa"
+    },
+    {
+      "archive_path": "models/best_v1.pt",
+      "path": "models/best_v1.pt",
+      "size_bytes": 6476714,
+      "crc32": "c4e575f2",
+      "sha256": "97983e18cfd032c94887b5ffe7886434229b09cfccc965e9a363c3441ade735c"
+    }
+  ]
+}

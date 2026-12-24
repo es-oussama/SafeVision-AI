@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "assembled_at_utc": "2026-12-05T09:48:43.901543+00:00",
+  "client_date": "2026-12-05",
+  "pytest": {
+    "passed": 127,
+    "seconds": 90.35,
+    "log": "outputs/streaming/tests-final.txt"
+  },
+  "node_checks": {
+    "node": "v26.14.0",
+    "checks_passed": [
+      "retired_backend_session_rejected",
+      "new_browser_uuid",
+      "current_backend_linked",
+      "stats_failure_invalidates_both_rates",
+      "stats_recovery",
+      "new_peer_survives_old_async_reply",
+      "old_video_callback_ignored",
+      "closed_peer_clears_rates",
+      "listeners_and_proxy_released"
+    ]
+  },
+  "pip_check": "No broken requirements found.",
+  "real_video_jobs": 12,
+  "frames_written_and_analyzed": 1700,
+  "real_video_results": "docs/streaming_benchmark.json",
+  "webrtc": "outputs/streaming/webrtc-acceptance.json",
+  "same_mode_restart": "outputs/streaming/restart-acceptance.json",
+  "video_ui": "outputs/streaming/video-ui-acceptance.json",
+  "model_weights": {
+    "fast": {
+      "path": "models/best_v1.pt",
+      "sha256": "97983e18cfd032c94887b5ffe7886434229b09cfccc965e9a363c3441ade735c",
+      "bytes": 6476714
+    },
+    "balanced": {
+      "path": "models/best_v2.pt",
+      "sha256": "a2be9dc1802016ba356589570fac89963a0cec60dcbc003f1160f878b6c540bc",
+      "bytes": 6507626
+    },
+    "detailed": {
+      "path": "models/best_v3.pt",
+      "sha256": "cf6568100464b3ce7a212e6b3c1446805f65ed451b3083b2c920f82baa5146aa",
+      "bytes": 22521258
+    }
+  },
+  "preserved_legacy_weights": {
+    "models/best.pt": "97983e18cfd032c94887b5ffe7886434229b09cfccc965e9a363c3441ade735c",
+    "models/backups/best-before-final-import.pt": "97983e18cfd032c94887b5ffe7886434229b09cfccc965e9a363c3441ade735c"
+  },
+  "http_status": {
+    "/": 200,
+    "/_stcore/health": 200
+  },
+  "physical_camera_tested": false,
+  "long_session_tested": false,
+  "ground_truth_accuracy_or_tracking_identity_evaluated": false,
+  "manual_protocol": "docs/WEBCAM_MANUAL_TESTS.md",
+  "report": "docs/STREAMING_VALIDATION.md",
+  "transport_warnings_log": "outputs/streaming/server-acceptance.stderr.log",
+  "transport_loss_free_claimed": false
+}

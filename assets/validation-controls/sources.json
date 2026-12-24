@@ -1,0 +1,34 @@
+[
+  {
+    "file": "unworn-vest.jpg",
+    "title": "Warnweste gelb-2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Warnweste_gelb-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Warnweste_gelb-2.jpg",
+    "author": "Magnus Mertens (User:Magmer); reworked by Otto Schraubinger",
+    "license": "CC BY-SA 2.0 DE",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/de/",
+    "role": "object-only vest control; visual inspection required; not benchmark ground truth",
+    "width": 1788,
+    "height": 1884,
+    "sha256": "0c956689de31392f5ec2a7a2bc16293ea579ae8c6b3cef66491c1f599d115c2e",
+    "size_bytes": 742232,
+    "retrieved_at_utc": "2026-12-10T21:35:18.824999+00:00",
+    "modifications": "none; original bytes retained"
+  },
+  {
+    "file": "unworn-hardhat.jpg",
+    "title": "Occupational Safety Equipment.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Occupational_Safety_Equipment.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Occupational_Safety_Equipment.jpg",
+    "author": "Atlantic Training LLC (Commons credits)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "role": "object-only helmet/gloves/goggles control; visual inspection required; not benchmark ground truth",
+    "width": 612,
+    "height": 650,
+    "sha256": "08db20a6ce9b28a75af86a53e2210f13384bd8957f3a004ff72230df18b8ddcb",
+    "size_bytes": 64101,
+    "retrieved_at_utc": "2026-12-10T21:35:19.132689+00:00",
+    "modifications": "none; original bytes retained"
+  }
+]

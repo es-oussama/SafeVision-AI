@@ -1,0 +1,55 @@
+{
+  "verified_at": "2026-12-04T00:02:01.257094+00:00",
+  "tests": {
+    "passed": 95,
+    "seconds": 82.61,
+    "original_cases_unchanged": 56,
+    "new_cases": 39,
+    "original_files_sha256_unchanged": 9
+  },
+  "archive_payloads_sha256_verified": 29,
+  "benchmark": {
+    "local": true,
+    "models": 3,
+    "runs_per_model": 45,
+    "threads": 4,
+    "model_sha_and_profile_verified": true
+  },
+  "browser": {
+    "desktop_page_states": 24,
+    "mobile_pages": 6,
+    "image_modes": 3,
+    "video_modes": 3,
+    "performance_tabs": 4,
+    "p95_interaction": true,
+    "learning_histories": 3
+  },
+  "webrtc": {
+    "emulated_camera_modes": 3,
+    "stop_mode_change_navigation_release": true,
+    "physical_camera_tested": false,
+    "first_attempt_timed_out": true
+  },
+  "translations": {
+    "catalog_key_parity": true,
+    "literal_tr_calls_covered": true
+  },
+  "documentation_links": {
+    "broken": []
+  },
+  "server": {
+    "pid": 15908,
+    "health": {
+      "http://localhost:8501/": 200,
+      "http://localhost:8501/_stcore/health": 200,
+      "http://127.0.0.1:8501/": 200,
+      "http://127.0.0.1:8501/_stcore/health": 200
+    },
+    "left_running": true
+  },
+  "limitations": [
+    "No local accuracy reevaluation: full annotated dataset absent.",
+    "No physical camera, prolonged streaming or long/audio video verification.",
+    "An initial WebRTC attempt under concurrent load disconnected; sequential cycles passed and the initial cause is not established."
+  ]
+}

@@ -1,0 +1,632 @@
+{
+  "scope": "Observed model detections from the immutable Balanced baseline; not exhaustive manual ground truth or accuracy labels.",
+  "source_video": "assets/demo/video3s.mp4",
+  "source_video_sha256": "df2f645caad8d90eee93ad1c5b012de4394981e5eeabd92e37bfc16101ea2fa4",
+  "baseline_raw_predictions": "outputs/final-validation-20261210/baseline/jobs/01-df2f645caad8/raw-predictions.jsonl",
+  "baseline_raw_predictions_sha256": "820208a3a7dae54dca1dc195a32c03c8f2c6f0ec3b6390e8204bf28c8197fb04",
+  "model_mode": "balanced",
+  "model_sha256": "a2be9dc1802016ba356589570fac89963a0cec60dcbc003f1160f878b6c540bc",
+  "input_size": 640,
+  "confidence": 0.25,
+  "nms_iou": 0.45,
+  "tracking": true,
+  "cases": [
+    {
+      "frame_index": 0,
+      "timestamp_seconds": 0.0,
+      "rgb_sha256": "6cb7c6a9df1010c59b6de4a876921c1efd78fe1c66bd7bd763171ff14890a0bc",
+      "width": 1920,
+      "height": 1080,
+      "detections": [
+        {
+          "id": "D001",
+          "class_id": 1,
+          "confidence": 0.8757975697517395,
+          "bbox": [
+            142.26641845703125,
+            49.9969482421875,
+            752.3020629882812,
+            1080.0
+          ]
+        },
+        {
+          "id": "D002",
+          "class_id": 2,
+          "confidence": 0.8423042893409729,
+          "bbox": [
+            163.4696044921875,
+            371.40399169921875,
+            692.2401123046875,
+            1080.0
+          ]
+        },
+        {
+          "id": "D003",
+          "class_id": 0,
+          "confidence": 0.8217867016792297,
+          "bbox": [
+            342.453369140625,
+            54.24169921875,
+            571.658447265625,
+            258.30322265625
+          ]
+        },
+        {
+          "id": "D004",
+          "class_id": 1,
+          "confidence": 0.5236389636993408,
+          "bbox": [
+            1159.2081298828125,
+            22.6351318359375,
+            1729.868408203125,
+            1080.0
+          ]
+        },
+        {
+          "id": "D005",
+          "class_id": 2,
+          "confidence": 0.4178480803966522,
+          "bbox": [
+            1205.3804931640625,
+            65.06048583984375,
+            1577.109375,
+            869.4845581054688
+          ]
+        }
+      ],
+      "baseline_people": [
+        {
+          "id": "D001",
+          "status": "detected_compliant",
+          "hardhat_id": "D003",
+          "vest_id": "D002",
+          "ambiguous": false,
+          "track_id": "c4076304-1715-4625-9258-8663bbc4125e:T0001",
+          "track_display_id": "T0001"
+        },
+        {
+          "id": "D004",
+          "status": "check_hardhat",
+          "hardhat_id": null,
+          "vest_id": "D005",
+          "ambiguous": false,
+          "track_id": "c4076304-1715-4625-9258-8663bbc4125e:T0002",
+          "track_display_id": "T0002"
+        }
+      ],
+      "baseline_unassigned_count": 0
+    },
+    {
+      "frame_index": 115,
+      "timestamp_seconds": 4.796458333333334,
+      "rgb_sha256": "7ec15c58a0d1155343e0978226ebf3e0f3f4a9063358447fa0a9420c8ef32d7b",
+      "width": 1920,
+      "height": 1080,
+      "detections": [
+        {
+          "id": "D001",
+          "class_id": 0,
+          "confidence": 0.8929219841957092,
+          "bbox": [
+            502.90386962890625,
+            44.73211669921875,
+            760.8265991210938,
+            240.99481201171875
+          ]
+        },
+        {
+          "id": "D002",
+          "class_id": 2,
+          "confidence": 0.8764621615409851,
+          "bbox": [
+            284.0774230957031,
+            391.74737548828125,
+            813.1001586914062,
+            1067.3878173828125
+          ]
+        },
+        {
+          "id": "D003",
+          "class_id": 1,
+          "confidence": 0.8753611445426941,
+          "bbox": [
+            252.6831817626953,
+            381.17742919921875,
+            950.5609130859375,
+            1080.0
+          ]
+        },
+        {
+          "id": "D004",
+          "class_id": 1,
+          "confidence": 0.7071995735168457,
+          "bbox": [
+            888.7305908203125,
+            133.87705993652344,
+            1228.8623046875,
+            1080.0
+          ]
+        },
+        {
+          "id": "D005",
+          "class_id": 2,
+          "confidence": 0.678967297077179,
+          "bbox": [
+            957.3191528320312,
+            341.02618408203125,
+            1341.4359130859375,
+            904.4864501953125
+          ]
+        }
+      ],
+      "baseline_people": [
+        {
+          "id": "D003",
+          "status": "check_equipment",
+          "hardhat_id": null,
+          "vest_id": null,
+          "ambiguous": false,
+          "track_id": "c4076304-1715-4625-9258-8663bbc4125e:T0001",
+          "track_display_id": "T0001"
+        },
+        {
+          "id": "D004",
+          "status": "check_hardhat",
+          "hardhat_id": null,
+          "vest_id": "D005",
+          "ambiguous": false,
+          "track_id": "c4076304-1715-4625-9258-8663bbc4125e:T0002",
+          "track_display_id": "T0002"
+        }
+      ],
+      "baseline_unassigned_count": 2
+    },
+    {
+      "frame_index": 230,
+      "timestamp_seconds": 9.592916666666667,
+      "rgb_sha256": "397444b859424a69e65d8ac872c03ba6031b576931f0e08e69c98039c513b3da",
+      "width": 1920,
+      "height": 1080,
+      "detections": [
+        {
+          "id": "D001",
+          "class_id": 0,
+          "confidence": 0.9110170006752014,
+          "bbox": [
+            370.23828125,
+            213.55673217773438,
+            678.3341674804688,
+            439.5325927734375
+          ]
+        },
+        {
+          "id": "D002",
+          "class_id": 2,
+          "confidence": 0.8913435339927673,
+          "bbox": [
+            227.88299560546875,
+            554.6004638671875,
+            680.936279296875,
+            1080.0
+          ]
+        },
+        {
+          "id": "D003",
+          "class_id": 1,
+          "confidence": 0.8617791533470154,
+          "bbox": [
+            129.7338104248047,
+            203.410400390625,
+            873.0685424804688,
+            1079.135009765625
+          ]
+        },
+        {
+          "id": "D004",
+          "class_id": 2,
+          "confidence": 0.7662398219108582,
+          "bbox": [
+            877.5996704101562,
+            406.60272216796875,
+            1243.1136474609375,
+            1067.74267578125
+          ]
+        },
+        {
+          "id": "D005",
+          "class_id": 1,
+          "confidence": 0.7448511123657227,
+          "bbox": [
+            780.8858642578125,
+            171.687744140625,
+            1438.7398681640625,
+            1080.0
+          ]
+        }
+      ],
+      "baseline_people": [
+        {
+          "id": "D003",
+          "status": "detected_compliant",
+          "hardhat_id": "D001",
+          "vest_id": "D002",
+          "ambiguous": false,
+          "track_id": "c4076304-1715-4625-9258-8663bbc4125e:T0002",
+          "track_display_id": "T0002"
+        },
+        {
+          "id": "D005",
+          "status": "check_hardhat",
+          "hardhat_id": null,
+          "vest_id": "D004",
+          "ambiguous": false,
+          "track_id": "c4076304-1715-4625-9258-8663bbc4125e:T0009",
+          "track_display_id": "T0009"
+        }
+      ],
+      "baseline_unassigned_count": 0
+    },
+    {
+      "frame_index": 346,
+      "timestamp_seconds": 14.431083333333333,
+      "rgb_sha256": "01ca6e4ea38713df2741214ecc366d5c1371c27c51a83c0269f45896070f4be1",
+      "width": 1920,
+      "height": 1080,
+      "detections": [
+        {
+          "id": "D001",
+          "class_id": 0,
+          "confidence": 0.8911479115486145,
+          "bbox": [
+            398.0027160644531,
+            275.8421630859375,
+            676.8580322265625,
+            460.3575439453125
+          ]
+        },
+        {
+          "id": "D002",
+          "class_id": 2,
+          "confidence": 0.8798415064811707,
+          "bbox": [
+            273.8334045410156,
+            560.2556762695312,
+            683.524169921875,
+            1080.0
+          ]
+        },
+        {
+          "id": "D003",
+          "class_id": 2,
+          "confidence": 0.8550018668174744,
+          "bbox": [
+            1031.586669921875,
+            566.9513549804688,
+            1475.5869140625,
+            1078.4149169921875
+          ]
+        },
+        {
+          "id": "D004",
+          "class_id": 1,
+          "confidence": 0.8294252753257751,
+          "bbox": [
+            981.1829223632812,
+            293.30419921875,
+            1493.828369140625,
+            1080.0
+          ]
+        },
+        {
+          "id": "D005",
+          "class_id": 1,
+          "confidence": 0.8236823081970215,
+          "bbox": [
+            203.53811645507812,
+            267.1871643066406,
+            847.0550537109375,
+            1076.832275390625
+          ]
+        },
+        {
+          "id": "D006",
+          "class_id": 0,
+          "confidence": 0.7150590419769287,
+          "bbox": [
+            1097.6473388671875,
+            314.98773193359375,
+            1241.8406982421875,
+            471.44512939453125
+          ]
+        }
+      ],
+      "baseline_people": [
+        {
+          "id": "D004",
+          "status": "detected_compliant",
+          "hardhat_id": "D006",
+          "vest_id": "D003",
+          "ambiguous": false,
+          "track_id": "c4076304-1715-4625-9258-8663bbc4125e:T0009",
+          "track_display_id": "T0009"
+        },
+        {
+          "id": "D005",
+          "status": "detected_compliant",
+          "hardhat_id": "D001",
+          "vest_id": "D002",
+          "ambiguous": false,
+          "track_id": "c4076304-1715-4625-9258-8663bbc4125e:T0002",
+          "track_display_id": "T0002"
+        }
+      ],
+      "baseline_unassigned_count": 0
+    },
+    {
+      "frame_index": 461,
+      "timestamp_seconds": 19.227541666666667,
+      "rgb_sha256": "c1fa201712cf683c203ff19c1a03daf7ac2c888759daa1ca69bfdd1fab59d89e",
+      "width": 1920,
+      "height": 1080,
+      "detections": [
+        {
+          "id": "D001",
+          "class_id": 2,
+          "confidence": 0.9299800395965576,
+          "bbox": [
+            20.00006103515625,
+            504.3416748046875,
+            481.23175048828125,
+            1080.0
+          ]
+        },
+        {
+          "id": "D002",
+          "class_id": 0,
+          "confidence": 0.9039586782455444,
+          "bbox": [
+            98.71852111816406,
+            229.73007202148438,
+            390.2237548828125,
+            426.5091247558594
+          ]
+        },
+        {
+          "id": "D003",
+          "class_id": 1,
+          "confidence": 0.8936347961425781,
+          "bbox": [
+            5.0329742431640625,
+            222.9638671875,
+            541.2275390625,
+            1080.0
+          ]
+        },
+        {
+          "id": "D004",
+          "class_id": 2,
+          "confidence": 0.7300482988357544,
+          "bbox": [
+            700.2485961914062,
+            559.3213500976562,
+            1244.805908203125,
+            1080.0
+          ]
+        },
+        {
+          "id": "D005",
+          "class_id": 1,
+          "confidence": 0.5707005262374878,
+          "bbox": [
+            663.167724609375,
+            78.94464111328125,
+            1231.3681640625,
+            1080.0
+          ]
+        },
+        {
+          "id": "D006",
+          "class_id": 2,
+          "confidence": 0.523368239402771,
+          "bbox": [
+            0.0,
+            559.048095703125,
+            106.6557846069336,
+            1080.0
+          ]
+        }
+      ],
+      "baseline_people": [
+        {
+          "id": "D003",
+          "status": "detected_compliant",
+          "hardhat_id": "D002",
+          "vest_id": "D001",
+          "ambiguous": false,
+          "track_id": "c4076304-1715-4625-9258-8663bbc4125e:T0002",
+          "track_display_id": "T0002"
+        },
+        {
+          "id": "D005",
+          "status": "check_hardhat",
+          "hardhat_id": null,
+          "vest_id": "D004",
+          "ambiguous": false,
+          "track_id": "c4076304-1715-4625-9258-8663bbc4125e:T0009",
+          "track_display_id": "T0009"
+        }
+      ],
+      "baseline_unassigned_count": 1
+    },
+    {
+      "frame_index": 569,
+      "timestamp_seconds": 23.732041666666667,
+      "rgb_sha256": "f24965a904170f203999f0c95e49807e44ff93dc50c28cb1bc05c6f09a9f42fb",
+      "width": 1920,
+      "height": 1080,
+      "detections": [
+        {
+          "id": "D001",
+          "class_id": 1,
+          "confidence": 0.9171491861343384,
+          "bbox": [
+            3.7104034423828125,
+            302.0929260253906,
+            695.1007690429688,
+            1080.0
+          ]
+        },
+        {
+          "id": "D002",
+          "class_id": 0,
+          "confidence": 0.9010326862335205,
+          "bbox": [
+            213.13352966308594,
+            0.180084228515625,
+            506.0826416015625,
+            191.69558715820312
+          ]
+        },
+        {
+          "id": "D003",
+          "class_id": 2,
+          "confidence": 0.8702799677848816,
+          "bbox": [
+            11.998626708984375,
+            294.56378173828125,
+            614.608154296875,
+            1065.964599609375
+          ]
+        },
+        {
+          "id": "D004",
+          "class_id": 2,
+          "confidence": 0.8230416178703308,
+          "bbox": [
+            1079.0260009765625,
+            227.4638671875,
+            1683.0076904296875,
+            1058.5028076171875
+          ]
+        },
+        {
+          "id": "D005",
+          "class_id": 1,
+          "confidence": 0.7588399648666382,
+          "bbox": [
+            1034.0721435546875,
+            43.0660400390625,
+            1760.99853515625,
+            1080.0
+          ]
+        }
+      ],
+      "baseline_people": [
+        {
+          "id": "D001",
+          "status": "check_equipment",
+          "hardhat_id": null,
+          "vest_id": null,
+          "ambiguous": false,
+          "track_id": "c4076304-1715-4625-9258-8663bbc4125e:T0002",
+          "track_display_id": "T0002"
+        },
+        {
+          "id": "D005",
+          "status": "check_hardhat",
+          "hardhat_id": null,
+          "vest_id": "D004",
+          "ambiguous": false,
+          "track_id": "c4076304-1715-4625-9258-8663bbc4125e:T0009",
+          "track_display_id": "T0009"
+        }
+      ],
+      "baseline_unassigned_count": 2
+    },
+    {
+      "frame_index": 576,
+      "timestamp_seconds": 24.024,
+      "rgb_sha256": "924f6419225d9eb8f903aadb37a152b7e3ea5598b3a64b357eb1298d4f35decd",
+      "width": 1920,
+      "height": 1080,
+      "detections": [
+        {
+          "id": "D001",
+          "class_id": 1,
+          "confidence": 0.9126721620559692,
+          "bbox": [
+            0.03973388671875,
+            374.0189208984375,
+            577.3035888671875,
+            1080.0
+          ]
+        },
+        {
+          "id": "D002",
+          "class_id": 0,
+          "confidence": 0.8986672759056091,
+          "bbox": [
+            80.8945083618164,
+            17.1434326171875,
+            366.53399658203125,
+            225.01089477539062
+          ]
+        },
+        {
+          "id": "D003",
+          "class_id": 2,
+          "confidence": 0.8835760354995728,
+          "bbox": [
+            0.0,
+            365.237548828125,
+            518.28662109375,
+            1080.0
+          ]
+        },
+        {
+          "id": "D004",
+          "class_id": 2,
+          "confidence": 0.8384933471679688,
+          "bbox": [
+            985.5252685546875,
+            281.163330078125,
+            1484.384033203125,
+            941.5127563476562
+          ]
+        },
+        {
+          "id": "D005",
+          "class_id": 1,
+          "confidence": 0.7663935422897339,
+          "bbox": [
+            934.1867065429688,
+            3.2815704345703125,
+            1670.7418212890625,
+            1076.8919677734375
+          ]
+        }
+      ],
+      "baseline_people": [
+        {
+          "id": "D001",
+          "status": "check_equipment",
+          "hardhat_id": null,
+          "vest_id": null,
+          "ambiguous": false,
+          "track_id": "c4076304-1715-4625-9258-8663bbc4125e:T0002",
+          "track_display_id": "T0002"
+        },
+        {
+          "id": "D005",
+          "status": "check_hardhat",
+          "hardhat_id": null,
+          "vest_id": "D004",
+          "ambiguous": false,
+          "track_id": "c4076304-1715-4625-9258-8663bbc4125e:T0009",
+          "track_display_id": "T0009"
+        }
+      ],
+      "baseline_unassigned_count": 2
+    }
+  ]
+}

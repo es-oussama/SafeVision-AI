@@ -1,0 +1,192 @@
+[
+  {
+    "file": "assets/icons/layout-dashboard.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/layout-dashboard.svg",
+    "sha256": "281ab865b4c04dab32a04023473e448f58be6a7ad90769450ac3349d79dc4aed"
+  },
+  {
+    "file": "assets/icons/image.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/image.svg",
+    "sha256": "619c9db58c879dce6250376ba67d9c9102ca6dbb3b1efb9294c9f180e22273a5"
+  },
+  {
+    "file": "assets/icons/video.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/video.svg",
+    "sha256": "d4fb6587f282c1152b953fe9494cd8ccafdf1e9f44957fbb7fe8dc7af0457597"
+  },
+  {
+    "file": "assets/icons/cctv.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/cctv.svg",
+    "sha256": "eca31d564c3874ded01cc78f2c7eccdc9c3de43a5c9ed609d4c2a1483e9a3d20"
+  },
+  {
+    "file": "assets/icons/chart-no-axes-combined.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/chart-no-axes-combined.svg",
+    "sha256": "c78cd9f846108d5edbaf3a16d9df1763a8dde97bd1d4b55f359b78daa01f3c4b"
+  },
+  {
+    "file": "assets/icons/info.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/info.svg",
+    "sha256": "bc977a64eb96f3e9c1041ffd09a3fceb70e3e65c02b571f76064062ed31f3cb9"
+  },
+  {
+    "file": "assets/icons/upload.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/upload.svg",
+    "sha256": "04b9443355c959b3477b7856ee40dffa79438e5bfdb4e9dbf5159341ace26408"
+  },
+  {
+    "file": "assets/icons/scan-eye.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/scan-eye.svg",
+    "sha256": "343741486dfe4188a80628e3b8ae7a71f6ac63e0de5fbf474674b053c8f80721"
+  },
+  {
+    "file": "assets/icons/cpu.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/cpu.svg",
+    "sha256": "6fb8cf8edbbbaa4b6a47ddbcc6879e8d2166613c663b93db0ac1fde566515362"
+  },
+  {
+    "file": "assets/icons/arrow-right.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/arrow-right.svg",
+    "sha256": "288397fdb73bb4f783cf9eabb726ff47357df1d4e3f1201dd748090579f108b9"
+  },
+  {
+    "file": "assets/icons/hard-hat.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/hard-hat.svg",
+    "sha256": "f2c7bcce1b99a42ad4b6f5041f055a4ce618c06a7927691c98d81c8c4fe4dde2"
+  },
+  {
+    "file": "assets/icons/person-standing.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/person-standing.svg",
+    "sha256": "02960f63be14df8543ec5dabf5250a47509c35f177eb90ef9c864aa7acc1161a"
+  },
+  {
+    "file": "assets/icons/shirt.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/shirt.svg",
+    "sha256": "6e7df3e5ab01881bce6e00eebd449c950fd8535de656c7b720e6cba6b5a70602"
+  },
+  {
+    "file": "assets/icons/clock-3.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/clock-3.svg",
+    "sha256": "21007df4799ad0c90e1833e35abc4fab1a7efe19f8bf7b63bbb61dd63360c405"
+  },
+  {
+    "file": "assets/icons/circle-check.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/circle-check.svg",
+    "sha256": "3e519680ab8e2a8ad8f56a340c10d61957d872237aaa868cf324b0900a74f384"
+  },
+  {
+    "file": "assets/icons/triangle-alert.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/triangle-alert.svg",
+    "sha256": "4866f38b8560d410f21e3226413e0b77997b6dfbb6931fadfe0a0d5aef9ffeb4"
+  },
+  {
+    "file": "assets/icons/download.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/download.svg",
+    "sha256": "21ee20839a201a74e612aafe7eaaf56f6ddc095c74aa5fcbb252c51f74a7535c"
+  },
+  {
+    "file": "assets/icons/settings-2.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/settings-2.svg",
+    "sha256": "461a8c978685f762e024c23647230f59f00bcae599a025645829435cadb6f3a4"
+  },
+  {
+    "file": "assets/icons/sun.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/sun.svg",
+    "sha256": "a3955c8b0425fcc5c9ba12d2bdd77fe53b2cd5dd05e7742a56f342e996fb2ef8"
+  },
+  {
+    "file": "assets/icons/moon.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/moon.svg",
+    "sha256": "47503477c9c6848eeaff01c324093e1a04a7d264220f580662d92f229eaa428e"
+  },
+  {
+    "file": "assets/icons/lock-keyhole.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/lock-keyhole.svg",
+    "sha256": "fc0b8b7590d1d9e9bb0112c5c2e15a78ade0bfeca6d6f8c79fbbe149236d74be"
+  },
+  {
+    "file": "assets/icons/maximize-2.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/maximize-2.svg",
+    "sha256": "f81488c6b37714d3aa402209ba9696bbc4e318d3b400a8eeba7188f25eb81340"
+  },
+  {
+    "file": "assets/icons/zoom-in.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/zoom-in.svg",
+    "sha256": "91206ae20013e2c84f2f5d09db5a7200f11698a84fc4e857b06fab2ce7c933f1"
+  },
+  {
+    "file": "assets/icons/eye.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/eye.svg",
+    "sha256": "5bf90197dd7629cad64a2e48d1186a71559deb6121207d10e3dc5b19ebaffdcf"
+  },
+  {
+    "file": "assets/icons/activity.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/activity.svg",
+    "sha256": "050fbcda05e13c2051cf857683645e19c6b180861ef4d0cc28a6f09ba1ea1666"
+  },
+  {
+    "file": "assets/icons/folder-open.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/folder-open.svg",
+    "sha256": "ee57452b40e71df310214091dd9da1941a397c83197b8ff8d7ae66dd4242578b"
+  },
+  {
+    "file": "assets/icons/shield-check.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/shield-check.svg",
+    "sha256": "8d4fcdbde5bba4abb1a2f6fe53e37ceb6343a1d5449a9d88f6f97c1971d26c4e"
+  },
+  {
+    "file": "assets/icons/file-text.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/file-text.svg",
+    "sha256": "486fab70d8ad3cdc69b5ff9b6c356a58d41fcc4c885359cbf9d6e088a7c47f70"
+  },
+  {
+    "file": "assets/icons/layers.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/layers.svg",
+    "sha256": "ce16d0a955e3581cda17f6b2fd5c5bc2034b405f9cecc31c8ebb8495b4afc1bb"
+  },
+  {
+    "file": "assets/icons/sliders-horizontal.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/sliders-horizontal.svg",
+    "sha256": "4a6b5404724a439227964670bf9eb71bcebd98384178441e50093f2620169b1a"
+  },
+  {
+    "file": "assets/icons/circle-help.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/circle-help.svg",
+    "sha256": "975db087da041530dbf59ba1e61a7b99c3519fad43dae6375e42ccc74ba63924"
+  },
+  {
+    "file": "assets/icons/arrow-up-right.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/arrow-up-right.svg",
+    "sha256": "50b2503b9d11881142255466b7e3461d022b919735841c321d72003ac9959fe1"
+  },
+  {
+    "file": "assets/icons/camera.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/camera.svg",
+    "sha256": "f48b4e6cb69c736630202728ed0fd41d8dbe3f2b743a644eaf58a69099dcb6d2"
+  },
+  {
+    "file": "assets/icons/x.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/x.svg",
+    "sha256": "4a9cdab38fbb96162e7dace28e33f4ca0e49d8963a6162abc3d4691b7d675117"
+  },
+  {
+    "file": "assets/icons/rotate-ccw.svg",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/rotate-ccw.svg",
+    "sha256": "622685386ab4017eabfde01cd74550a20b1924df233b353f73b6b155371f2afd"
+  },
+  {
+    "file": "assets/licenses/Lucide-LICENSE.txt",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/LICENSE",
+    "sha256": "1e7290b35280a048667bbf0ebabac1c7fd52a75300e8b2946ac165715997f2bc"
+  },
+  {
+    "file": "static/fonts/InterVariable.woff2",
+    "source": "https://raw.githubusercontent.com/rsms/inter/v4.1/docs/font-files/InterVariable.woff2",
+    "sha256": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3"
+  },
+  {
+    "file": "assets/licenses/Inter-LICENSE.txt",
+    "source": "https://raw.githubusercontent.com/rsms/inter/v4.1/LICENSE.txt",
+    "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a"
+  }
+]

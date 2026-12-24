@@ -1,0 +1,38 @@
+{
+  "provenance": "User-provided finalization request, 2026-12-03; per-class final test metrics and dataset counts are not present as CSV rows in the ZIP.",
+  "source_request": "C:/Users/hh/.codex/attachments/0b792766-c6d6-4324-925c-343c5af0cfb3/Pasted text.txt",
+  "validation_dataset": {
+    "images": 114,
+    "instances": 286
+  },
+  "test_dataset": {
+    "images": 82,
+    "instances": 345
+  },
+  "final_test_v2_by_class": [
+    {
+      "Class": "Hardhat",
+      "Precision (%)": 96.8,
+      "Recall (%)": 81.8,
+      "AP50 (%)": 89.8
+    },
+    {
+      "Class": "Person",
+      "Precision (%)": 86.9,
+      "Recall (%)": 73.0,
+      "AP50 (%)": 84.3
+    },
+    {
+      "Class": "Safety Vest",
+      "Precision (%)": 91.9,
+      "Recall (%)": 78.7,
+      "AP50 (%)": 84.8
+    }
+  ],
+  "missing_values": [
+    "No final test AP50-95 per class was supplied.",
+    "No final test evaluation for V1 or V3 was supplied.",
+    "No dataset labels or raw validation/test images were supplied for a local accuracy reevaluation."
+  ],
+  "source_request_sha256": "8a90f4399bc874ff970a7567296cf6fc16b20eae7ec6815a80a4f8ec8cb4543f"
+}
